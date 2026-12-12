@@ -1,0 +1,1028 @@
+{
+  "blog_post_1": {
+    "introduction": "Traveling to Europe requires reliable internet. SimHub Global offers high-quality travel SIMs with 4G/5G data and unlimited calls.",
+    "meta_description": "Discover the top 5 travel SIMs for Europe in 2025. Compare data, prices, and coverage. Buy cheap SIMs at SimHub Global, Hanoi!",
+    "meta_keywords": "Europe travel SIM, eSIM Europe, cheap SIM, SimHub Global, Europe travel 2025",
+    "meta_title": "Top 5 Travel SIMs for Europe 2025 - SimHub Global",
+    "og_description": "Discover the top 5 travel SIMs for Europe in 2025. Compare data, prices, and coverage. Buy cheap SIMs at SimHub Global, Hanoi!",
+    "og_image": "/og-image-blog-1.jpg",
+    "og_title": "Top 5 Travel SIMs for Europe 2025 - SimHub Global",
+    "title": "Top 5 Travel SIMs for Europe in 2025",
+    "twitter_description": "Discover the top 5 travel SIMs for Europe in 2025. Compare data, prices, and coverage. Buy cheap SIMs at SimHub Global, Hanoi!",
+    "twitter_image": "/og-image-blog-1.jpg",
+    "twitter_title": "Top 5 Travel SIMs for Europe 2025 - SimHub Global"
+  },
+  "cart": {
+    "actions": {
+      "addedToCart": "Added to cart, add to cart to proceed to checkout",
+      "addToCart": "Add to cart",
+      "checkout": "Proceed to checkout",
+      "contactToOrder": "Contact to order",
+      "continueShopping": "← Continue shopping",
+      "quantity": "Quantity",
+      "remove": "Remove product"
+    },
+    "breadcrumb": {
+      "cart": "Cart ({count} products)",
+      "home": "Home"
+    },
+    "empty": {
+      "description": "Continue shopping",
+      "title": "Your cart is empty"
+    },
+    "orderNote": {
+      "label": "Order note (optional)",
+      "placeholder": "Enter your order note..."
+    },
+    "product": {
+      "country": "Thailand",
+      "data": "{data}",
+      "days": "{days} days",
+      "discount": "-{percent}%"
+    },
+    "security": {
+      "description": "Your information is secure",
+      "title": "Secure Payment"
+    },
+    "summary": {
+      "discount": "Discount:",
+      "shipping": "Shipping:",
+      "shippingFree": "Free",
+      "subtotal": "Subtotal:",
+      "title": "Order Summary",
+      "total": "Total:"
+    },
+    "title": "Your Cart"
+  },
+  "checkout": {
+    "alerts": {
+      "fillAllRequiredFields": "Please fill in all required fields",
+      "selectPaymentMethod": "Please select payment method"
+    },
+    "discount": {
+      "code": "CODE10",
+      "title": "Discount"
+    },
+    "orderNotes": {
+      "optional": "Optional",
+      "placeholder": "Enter note (if any)",
+      "title": "Order Notes"
+    },
+    "orderSummary": {
+      "quantity": "Quantity: {quantity}",
+      "subtotal": "Provisional",
+      "title": "Order Summary",
+      "total": "Total"
+    },
+    "payment": {
+      "digitalPayment": {
+        "description": "Scan QR code for fast and secure payment",
+        "title": "QR payment"
+      },
+      "title": "Payment method"
+    },
+    "paymentInfo": "Payment Information",
+    "personalInfo": {
+      "address": "Address",
+      "addressPlaceholder": "Enter Shipping Address",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter Phone Number",
+      "required": "*"
+    },
+    "submitOrder": "Place Order",
+    "support": {
+      "email": "Email: simhubglobal2022@gmail.com",
+      "phone": "Phone: 0344535812",
+      "title": "Customer Support"
+    },
+    "title": "Checkout",
+    "vat": {
+      "description": "Price includes VAT. If you need a VAT invoice, please contact",
+      "link": "support",
+      "note": "after ordering.",
+      "title": "VAT information"
+    }
+  },
+  "contact": {
+    "description": "Contact us today by filling out the form below or contacting us directly via email:",
+    "email": "simhubglobal2022@gmail.com",
+    "emailLabel": "Zalo/Hotline: 0344535812",
+    "form": {
+      "characters": "characters",
+      "email": "Email",
+      "emailPlaceholder": "Enter email",
+      "error": "Unable to send message. Please try again later.",
+      "errors": {
+        "emailInvalid": "Invalid email",
+        "emailRequired": "Please enter email",
+        "messageRequired": "Please enter message",
+        "messageTooLong": "Message must not exceed 500 characters self",
+        "messageTooShort": "Message must be at least 10 characters",
+        "nameRequired": "Please enter your full name",
+        "phoneInvalid": "Phone number must be 10-15 digits",
+        "phoneRequired": "Please enter your phone number"
+      },
+      "errorValidation": "Please double-check the information entered.",
+      "message": "Message",
+      "messagePlaceholder": "Enter message",
+      "name": "Name",
+      "namePlaceholder": "Enter name",
+      "phone": "Phone number",
+      "phonePlaceholder": "Enter phone number",
+      "required": "*",
+      "submit": "Send request",
+      "submitting": "Sending...",
+      "success": "Your message has been sent successfully!"
+    },
+    "imageAlt": "Contact us",
+    "title": "Are you ready to become our strategic partner?"
+  },
+  "contact_page": {
+    "address": "No. 2, Cong Hoa, Thanh Tri, Hanoi, Vietnam",
+    "email": "simhubglobal2022@gmail.com",
+    "hotline": "+84344535812",
+    "meta_description": "Contact SimHub Global at No. 2, Cong Hoa, Thanh Tri, Hanoi to buy international travel SIMs and cheap eSIMs. Hotline: +84344535812.",
+    "meta_keywords": "travel SIM Hanoi, buy SIM Thanh Tri, SimHub Global, international eSIM",
+    "meta_title": "Contact SimHub Global - Buy Travel SIMs in Hanoi",
+    "og_description": "Contact SimHub Global at No. 2, Cong Hoa, Thanh Tri, Hanoi to buy international travel SIMs and cheap eSIMs. Hotline: +84344535812.",
+    "og_image": "/og-image-contact.jpg",
+    "og_title": "Contact SimHub Global - Travel SIMs in Hanoi",
+    "title": "Contact SimHub Global - Travel SIMs in Hanoi",
+    "twitter_description": "Contact SimHub Global at No. 2, Cong Hoa, Thanh Tri, Hanoi to buy international travel SIMs and cheap eSIMs. Hotline: +84344535812.",
+    "twitter_image": "/og-image-contact.jpg",
+    "twitter_title": "Contact SimHub Global - Travel SIMs in Hanoi",
+    "whatsapp_zalo": "(+84)981633016 - (+84)344535812"
+  },
+  "Esim": {
+    "locale": "en",
+    "product": {
+      "addToCart": "View details",
+      "price": "Price:"
+    },
+    "tabs": {
+      "africa": "Africa",
+      "all": "All",
+      "antarctica": "Antarctica",
+      "asia": "Asia",
+      "australia": "Australia",
+      "europe": "Europe",
+      "north_america": "North America",
+      "south_america": "South America"
+    },
+    "title": "Esim Products",
+    "viewAll": "View all"
+  },
+  "ESimGuide": {
+    "android": {
+      "image_alt": "Guide to check if an Android device supports eSIM",
+      "no_esim": {
+        "description": "Try finding a",
+        "description_part2": "that suits you here.",
+        "link_text": "physical travel SIM",
+        "title": "Does Your Device Not Support eSIM?"
+      },
+      "section_title": "For Android Devices",
+      "step1": {
+        "instructions": {
+          "connections_path": "Settings > Connections",
+          "step1": "Go to"
+        },
+        "label": "Step 1"
+      },
+      "step2": {
+        "instructions": {
+          "add_mobile_plan": "Add Mobile Plan",
+          "sim_manager": "SIM Manager",
+          "step1": "Check the",
+          "step1_part2": ". If there is an option for",
+          "step1_part3": ", your phone supports eSIM."
+        },
+        "label": "Step 2"
+      }
+    },
+    "header": "Guide to Check if Your Device Supports eSIM",
+    "ios": {
+      "no_esim": {
+        "description": "Try finding a",
+        "description_part2": "that suits you here.",
+        "link_text": "physical travel SIM",
+        "title": "Does Your Device Not Support eSIM?"
+      },
+      "section_title": "For iOS Devices (iPhone, iPad)",
+      "step1": {
+        "description": "If your device is carrier-locked, you cannot use an eSIM purchased from .",
+        "image_alt": "Guide to check if an iOS device is carrier-locked",
+        "instructions": {
+          "above": "above",
+          "carrier_lock": "Carrier Lock",
+          "model_name": "Model Name",
+          "no_sim_restrictions": "“No SIM restrictions”",
+          "settings_path": "Settings > General > About",
+          "step1": "Go to",
+          "step2": "Check the",
+          "step2_part2": "and compare it with the list of eSIM-supported devices",
+          "step3": "Check the",
+          "step3_part2": ". If it says",
+          "step3_part3": ", your device is not carrier-locked."
+        },
+        "title": "Step 1: Ensure Your Device is Not Carrier Locked",
+        "warning": "A carrier-locked iPhone can only use a SIM from a single carrier and is bound by a usage contract."
+      },
+      "step2": {
+        "image_alt": "Guide to check if an iOS device supports eSIM",
+        "instructions": {
+          "add_cellular_plan": "“Add Cellular Plan”",
+          "add_esim": "“Add eSIM”",
+          "cellular_path": "Settings > Cellular",
+          "step1": "Go to",
+          "step2": "Check the SIM section. If you see",
+          "step2_part2": "(Add eSIM) or",
+          "step2_part3": ", your device supports eSIM."
+        },
+        "title": "Step 2: Check if Your Device Supports eSIM"
+      }
+    },
+    "meta": {
+      "description": "Learn how to check if your iOS or Android device supports eSIM with a detailed guide from . Follow steps to verify carrier lock and eSIM compatibility.",
+      "keywords": "eSIM, check eSIM, iOS eSIM, Android eSIM, , travel SIM, eSIM guide"
+    },
+    "title": "Guide to Check if Your Device Supports eSIM"
+  },
+  "EsimInfo": {
+    "description": "eSIM is a convenient new technology that allows you to purchase and use internet plans anytime, anywhere without needing to insert or remove a physical SIM card.",
+    "sections": {
+      "check_esim_support": {
+        "description": "First, check if your device supports eSIM",
+        "link": "here",
+        "title": "eSIM-supported phones"
+      },
+      "easy_setup": {
+        "description": "The eSIM will be sent to your email instantly. With just a few simple steps, you can start using the internet with we eSIM!",
+        "title": "Easy eSIM setup"
+      },
+      "online_payment": {
+        "description": "Easily purchase an eSIM with various payment methods",
+        "title": "Online payment"
+      }
+    },
+    "title": "What is eSIM and how does it work?"
+  },
+  "ESimSupportModal": {
+    "closeButtonAriaLabel": "Close",
+    "method1": {
+      "title": "Method 1: Quick lookup using the list below"
+    },
+    "method2": {
+      "description": "Check if your device supports eSIM and is not carrier-locked by following these steps:",
+      "physicalSimLink": "Find a suitable physical SIM here",
+      "physicalSimText": "Your device doesn’t support eSIM?",
+      "steps": [
+        "Go to <strong>Settings</strong> > <strong>Cellular</strong> (or <strong>Connections</strong> on Android) > <strong>SIM Management</strong>.",
+        "Look for the <strong>Add eSIM</strong> or <strong>Add Mobile Plan</strong> option. If present, your device supports eSIM.",
+        "Check for <strong>EID</strong> in <strong>Settings</strong> > <strong>About</strong> or dial <strong>*#06#</strong>. If an EID appears, your device supports eSIM.",
+        "Contact your carrier to confirm the device is not carrier-locked."
+      ],
+      "title": "Method 2: Check on your device"
+    },
+    "notesLabel": "Notes",
+    "supportedDevices": {
+      "Apple": {
+        "notes": [
+          "iPhones with dual physical SIMs do not support eSIM. Check Settings > Cellular > Add eSIM.",
+          "All iPhones purchased from China, Hong Kong, or Macau do NOT support eSIM, except iPhone 13 Mini, iPhone 12 Mini, iPhone SE (2020), and iPhone XS."
+        ]
+      },
+      "Google": {
+        "notes": [
+          "Pixel 3 purchased from Australia, Japan, Taiwan, or with US/Canada carriers (except Sprint and Google Fi) do not support eSIM.",
+          "Pixel 3a purchased in Japan, Southeast Asia, or with Verizon do not support eSIM."
+        ]
+      },
+      "Huawei": {
+        "notes": [
+          "All Huawei devices purchased from China do not support eSIM.",
+          "P40 Pro+ and P50 Pro+ do not support eSIM."
+        ]
+      },
+      "Oppo": {
+        "notes": [
+          "Oppo Lite series do not support eSIM.",
+          "Check EID in Settings > About Phone to confirm eSIM support."
+        ]
+      },
+      "Others": {
+        "notes": [
+          "Some devices may not support eSIM depending on the region or carrier.",
+          "Contact the manufacturer to confirm eSIM support for specific devices."
+        ]
+      },
+      "Samsung": {
+        "notes": [
+          "All Samsung S20 FE and S21 FE do not support eSIM.",
+          "Samsung devices purchased from China, Hong Kong, Macau, or Taiwan do NOT support eSIM.",
+          "S20/S21, Z Flip 5G, Note 20 Ultra, and Z Fold 2 purchased from the US do not support eSIM.",
+          "Most Samsung devices purchased from South Korea do not support eSIM, except S23, S23+, S23 Ultra, Z Flip4, Z Fold4, Z Flip5, Z Fold5, and A54 5G."
+        ]
+      },
+      "Sony": {
+        "notes": ["Not all Xperia devices support eSIM. Check specifications."]
+      }
+    },
+    "title": "Check eSIM Supported Devices",
+    "warningSection": {
+      "contactNote": "For certainty, please contact the place of purchase to confirm the most accurate information.",
+      "description": "Please ensure your phone supports eSIM before purchasing. The information below is for reference only, and we are not responsible for any changes to this information. We will not refund for any phones that do not support eSIM, including the following cases:",
+      "list": [
+        "Some dual physical SIM phones do not support eSIM.",
+        "Phones locked to a specific carrier (long-term contract subscriptions).",
+        "Some phone models purchased in certain countries, see details below."
+      ],
+      "title": "Important Notice"
+    }
+  },
+  "footer": {
+    "categories": {
+      "america": "America SIM",
+      "asia": "Asia SIM",
+      "australia_africa": "Australia - Africa SIM",
+      "europe": "Europe SIM",
+      "title": "SIM Categories"
+    },
+    "contact": {
+      "address": "Address: No. 2, Cong Hoa, Thanh Tri, Hanoi, Vietnam",
+      "email": "Email",
+      "email_address": "simhubglobal2022@gmail.com",
+      "hotline": "Hotline",
+      "hotline_number_1": "0344535812",
+      "hotline_number_2": "0981633016",
+      "title": "Contact"
+    },
+    "copyright": "© 2025 {simHub}. Designed by {wFourTech}.",
+    "payment_connect": {
+      "bank_alt": "Bank transfer payment method",
+      "cod_alt": "Cash on Delivery payment method",
+      "facebook_alt": "Visit our Facebook page",
+      "title": "Payment & Connect",
+      "zalo_alt": "Contact us on Zalo"
+    }
+  },
+  "header": {
+    "closeAriaLabel": "Close modal",
+    "title": "Check eSIM Supported Devices"
+  },
+  "hero": {
+    "description": "Whether you are a business partner or individual partner, whether you are a local partner or international partner, we brings many diverse cooperation opportunities to help partners expand their reach, breakthrough revenue and drive success.",
+    "title": "Diversify unlimited revenue with we"
+  },
+  "home_page": {
+    "meta_description": "Buy international travel SIMs and cheap eSIMs at SimHub Global, Hanoi. Coverage in Asia, Europe, Americas, Australia. Hotline: +84344535812.",
+    "meta_keywords": "travel SIM, international eSIM, Europe SIM, Asia SIM, buy SIM Hanoi, SimHub Global",
+    "meta_title": "SimHub Global - International Travel SIMs, Cheap eSIMs",
+    "og_description": "Buy international travel SIMs and cheap eSIMs at SimHub Global, Hanoi. Coverage in Asia, Europe, Americas, Australia. Hotline: +84344535812.",
+    "og_image": "/og-image-home.jpg",
+    "og_title": "SimHub Global - Cheap International Travel SIMs",
+    "title": "SimHub Global - Buy Cheap International Travel SIMs in Hanoi",
+    "twitter_description": "Buy international travel SIMs and cheap eSIMs at SimHub Global, Hanoi. Coverage in Asia, Europe, Americas, Australia. Hotline: +84344535812.",
+    "twitter_image": "/og-image-home.jpg",
+    "twitter_title": "SimHub Global - Cheap International Travel SIMs",
+    "welcome": "Connect anywhere with SimHub Global! Your trusted provider of travel SIMs and eSIMs for Asia, Europe, Americas, and Australia-Pacific."
+  },
+  "LoginPage": {
+    "breadcrumb": {
+      "account": "Account",
+      "home": "Home",
+      "login": "Login"
+    },
+    "forgot_password_link": "Reset password",
+    "forgot_password_prompt": "Forgot your password?",
+    "form": {
+      "email_label": "Email",
+      "email_placeholder": "Enter your email address",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "submit": "Login"
+    },
+    "register_link": "Register now",
+    "register_prompt": "Don't have an account?",
+    "title": "Login"
+  },
+  "meta": {
+    "description": "SIM- eSIM Travel - simhubglobal.com, cheap SIMs, and eSIMs at SimHub Global. Fast internet connection, easy activation, and global coverage for travelers in Vietnam and worldwide.",
+    "keywords": "SIM- eSIM Travel - simhubglobal.com, cheap SIM, eSIM, SIM- eSIM Travel Vietnam, international eSIM travel, buy SIM online, international SIM, eSIM Vietnam, SIM- eSIM Travel card, eSIM activation, SimHub Global",
+    "title": "SIM- eSIM Travel - simhubglobal.com & International, Cheap eSIM - SimHub Global"
+  },
+  "method1": {
+    "title": "Method 1: Quick Lookup in the List Below"
+  },
+  "method2": {
+    "description": "Check if your device supports eSIM by following <a>these steps.</a>",
+    "title": "Method 2: Check on Your Device"
+  },
+  "Navigation": {
+    "africa": "Africa",
+    "antarctica": "Antarctica",
+    "asia": "Asia",
+    "australia": "Australia",
+    "austria": "Austria",
+    "belgium": "Belgium",
+    "bulgaria": "Bulgaria",
+    "cambodia": "Cambodia",
+    "cart": "Cart",
+    "chinaMainland": "Mainland China",
+    "consultation": "Free eSIM Travel Consultation",
+    "croatia": "Croatia",
+    "cyprus": "Cyprus",
+    "czechrepublic": "Czech Republic",
+    "denmark": "Denmark",
+    "eSim": "eSIM",
+    "estonia": "Estonia",
+    "europe": "Europe",
+    "europeRussia": "Europe/Russia",
+    "finland": "Finland",
+    "france": "France",
+    "frenchguiana": "French Guiana",
+    "germany": "Germany",
+    "gibraltar": "Gibraltar",
+    "greece": "Greece",
+    "guides": "Guides",
+    "home": "Home",
+    "hongkong": "Hong Kong",
+    "hungary": "Hungary",
+    "iceland": "Iceland",
+    "india": "India",
+    "indonesia": "Indonesia",
+    "ireland": "Ireland",
+    "italy": "Italy",
+    "japan": "Japan",
+    "laos": "Laos",
+    "latvia": "Latvia",
+    "liechtenstein": "Liechtenstein",
+    "lithuania": "Lithuania",
+    "login": "Login",
+    "luxembourg": "Luxembourg",
+    "macau": "Macau",
+    "malaysia": "Malaysia",
+    "malta": "Malta",
+    "netherlands": "Netherlands",
+    "northAmerica": "North America",
+    "norway": "Norway",
+    "partnership": "Partnership",
+    "physicalSim": "Physical SIM",
+    "poland": "Poland",
+    "portugal": "Portugal",
+    "product": "Product",
+    "promotions": "Promotions",
+    "register": "Register",
+    "reunion": "Reunion",
+    "romania": "Romania",
+    "russia": "Russia",
+    "singapore": "Singapore",
+    "slovakia": "Slovakia",
+    "slovenia": "Slovenia",
+    "southAmerica": "South America",
+    "southkorea": "South Korea",
+    "spain": "Spain",
+    "support": "24/7 Support",
+    "sweden": "Sweden",
+    "switzerland": "Switzerland",
+    "taiwan": "Taiwan",
+    "thailand": "Thailand",
+    "uae": "UAE",
+    "uk": "United Kingdom",
+    "usa": "United States",
+    "vietnam": "Vietnam"
+  },
+  "partnership": {
+    "common": {
+      "closeModal": "Close",
+      "otherOptions": "Explore other partnership options",
+      "ourPartners": "Our Partners",
+      "whyPartner": "Why should you partner with us?"
+    },
+    "contact": {
+      "description": "Contact us today by filling out the form below or reaching out directly via email:",
+      "email": "simhubglobal2022@gmail.com",
+      "emailLabel": "Zalo/Hotline: 0344535812",
+      "form": {
+        "characters": "characters",
+        "email": "Email",
+        "emailPlaceholder": "Enter email",
+        "error": "Unable to send message. Please try again later.",
+        "errors": {
+          "emailInvalid": "Invalid email",
+          "emailRequired": "Please enter an email",
+          "messageRequired": "Please enter a message",
+          "messageTooLong": "Message must not exceed 500 characters",
+          "messageTooShort": "Message must be at least 10 characters",
+          "nameRequired": "Please enter your full name",
+          "phoneInvalid": "Phone number must be 10-15 digits",
+          "phoneRequired": "Please enter a phone number"
+        },
+        "errorValidation": "Please check the entered information.",
+        "message": "Message",
+        "messagePlaceholder": "Enter message",
+        "name": "Name",
+        "namePlaceholder": "Enter name",
+        "phone": "Phone Number",
+        "phonePlaceholder": "Enter phone number",
+        "required": "*",
+        "submit": "Submit Request",
+        "submitting": "Submitting...",
+        "success": "Your message has been sent successfully!"
+      },
+      "imageAlt": "Contact us",
+      "title": "Are you ready to become our strategic partner?"
+    },
+    "hero": {
+      "description": "Whether you are a business or individual partner, local or international, we offer diverse partnership opportunities to help you expand your reach, boost revenue, and drive success.",
+      "title": "Diversify your revenue without limits with us"
+    },
+    "programs": {
+      "apiIntegration": {
+        "benefits": [
+          "Expand your services with a variety of connected product options to attract new users and increase engagement.",
+          "Operate seamlessly with a simple, fast, and efficient API integration process supported by our highly skilled team.",
+          "Enhance user experience with convenient and secure mobile data access anytime, anywhere.",
+          "Reach a broader target audience through mutual marketing campaigns aimed at shared growth.",
+          "Ensure customer satisfaction with our exclusive, reliable eSIM/SIM products and 24/7 multilingual customer support."
+        ],
+        "description": "Integrate our solutions into your platform, offering diverse product options to enhance user choice. Improve user experience, attract new customers, and benefit from mutual marketing opportunities.",
+        "modalDescription": "We are seeking partnerships with super apps and e-commerce platforms to integrate our solutions and reach a larger user base.",
+        "modalTitle": "Seamless API integration for smooth operations and diversified services for your business",
+        "title": "API Integration Partner"
+      },
+      "distribution": {
+        "benefits": [
+          "Competitive wholesale prices to maximize profits, expand services, and attract new customers.",
+          "Dedicated support from our expert team to help you understand customers, boost sales, and maximize profits.",
+          "Ensure customer satisfaction with our exclusive, reliable eSIM/SIM products and 24/7 multilingual customer support.",
+          "Exclusive value with advanced eSIM/SIM solutions tailored for your customers."
+        ],
+        "description": "Expand your offerings and attract new customers with our exclusive eSIM/SIM solutions. Enjoy competitive pricing with high profit margins, dedicated support, and personalized wholesale programs.",
+        "modalDescription": "We are looking for agents, tour guides, travel companies, or any partners capable of distributing our eSIM/SIM products to a larger user base.",
+        "modalTitle": "Expand your reach and revenue with us!",
+        "title": "Distribution Partner"
+      },
+      "learnMore": "Learn More",
+      "marketing": {
+        "benefits": [
+          "Earn up to 20% commission per order, along with attractive cash and in-kind rewards based on revenue tiers.",
+          "Provide unique value to your audience with personalized discount codes, setting your content channels apart from competitors.",
+          "Dedicated support from experienced experts ready to answer your questions, provide guidance, and supply necessary materials.",
+          "Fast and convenient payments, as we always understand and respect our partners."
+        ],
+        "description": "Maximize your passive income with our competitive affiliate program. Save time with pre-provided marketing materials and our 24/7 customer support team, reducing your consultation efforts.",
+        "modalDescription": "We are seeking affiliate marketing partners such as KOLs, KOCs, bloggers, influencers, or content creators of any scale, industry, or following to help us promote our high-performance eSIM/SIM solutions to potential customers.",
+        "modalTitle": "Skyrocket your passive income with our high-conversion affiliate program.",
+        "title": "Marketing Partner"
+      },
+      "telecom": {
+        "benefits": [
+          "Optimize complex operational costs while ensuring target revenue.",
+          "Customize your eSIM services to suit your target market and existing services, enhancing differentiation and competitiveness.",
+          "Commit to eSIM innovation through user-friendly feature development and future partnerships.",
+          "24/7 customer support with multilingual capabilities and specialized travel training."
+        ],
+        "description": "We are seeking MNOs/MVNOs to provide customers with a wider range of high-quality eSIM/SIM products. Join us to expand your customer market with our platform, which reaches tens of millions of users.",
+        "modalDescription": "We are seeking MNOs/MVNOs to provide customers with a wider range of high-quality eSIM/SIM products. Join us to expand your customer market with our platform, which reaches tens of millions of users.",
+        "modalTitle": "Optimize operational costs and expand your international market with us!",
+        "title": "Telecom Partner"
+      },
+      "title": "Explore our partnership programs below:"
+    }
+  },
+  "physicalSim": {
+    "description": "Try finding a physical SIM compatible with your device <a>here!</a>",
+    "title": "Your Device Doesn't Support eSIM?"
+  },
+  "product_asia_sim": {
+    "description": "Stay connected in Asia with our 5GB 4G/5G SIM and unlimited calls for 15 days. Perfect for Japan, South Korea, Thailand, and more.",
+    "meta_description": "Buy a 5GB 4G/5G Asia travel SIM with unlimited calls. Covers Japan, South Korea, Thailand. Order now at SimHub Global!",
+    "meta_keywords": "Asia travel SIM, eSIM Asia, 5GB SIM, cheap SIM, SimHub Global",
+    "meta_title": "Asia Travel SIM 5GB - SimHub Global",
+    "og_description": "Buy a 5GB 4G/5G Asia travel SIM with unlimited calls. Covers Japan, South Korea, Thailand. Order now at SimHub Global!",
+    "og_image": "/og-image-asia-sim.jpg",
+    "og_title": "Asia Travel SIM 5GB - SimHub Global",
+    "title": "Asia Travel SIM - 5GB Data, Unlimited Calls",
+    "twitter_description": "Buy a 5GB 4G/5G Asia travel SIM with unlimited calls. Covers Japan, South Korea, Thailand. Order now at SimHub Global!",
+    "twitter_image": "/og-image-asia-sim.jpg",
+    "twitter_title": "Asia Travel SIM 5GB - SimHub Global"
+  },
+  "product_europe_sim": {
+    "description": "Stay connected while traveling in Europe with our 10GB 4G/5G SIM and unlimited calls for 30 days. Covers France, Italy, Germany, and 30+ countries.",
+    "meta_description": "Buy a 10GB 4G/5G Europe travel SIM with unlimited calls, covering 30+ countries. Supports eSIM, saves on roaming costs. Order now at SimHub Global!",
+    "meta_keywords": "Europe travel SIM, eSIM Europe, 10GB SIM, cheap SIM, SimHub Global",
+    "meta_title": "Cheap Europe Travel SIM 10GB - SimHub Global",
+    "og_description": "Buy a 10GB 4G/5G Europe travel SIM with unlimited calls. Covers 30+ countries, supports eSIM. Order now at SimHub Global!",
+    "og_image": "/og-image-europe-sim.jpg",
+    "og_title": "Europe Travel SIM 10GB - SimHub Global",
+    "title": "Europe Travel SIM - 10GB Data, Unlimited Calls",
+    "twitter_description": "Buy a 10GB 4G/5G Europe travel SIM with unlimited calls. Covers 30+ countries, supports eSIM. Order now at SimHub Global!",
+    "twitter_image": "/og-image-europe-sim.jpg",
+    "twitter_title": "Europe Travel SIM 10GB - SimHub Global"
+  },
+  "productDetail": {
+    "actions": {
+      "addedToCart": "Added to cart successfully",
+      "addToCart": "Add to Cart",
+      "buyNow": "Buy Now",
+      "contactToOrder": "Unable to order",
+      "contactUs": "Contact Us",
+      "quantity": "Quantity:"
+    },
+    "contactInfo": {
+      "zaloHotline": "Contact Zalo/Hotline: 0344535812",
+      "zaloHotlineShort": "Contact Zalo/Hotline: 0344535812"
+    },
+    "contactSupport": {
+      "email": "Email",
+      "hotline": "Hotline",
+      "title": "Contact Support",
+      "zalo": "Zalo"
+    },
+    "currencyCode": "USD",
+    "customization": {
+      "capacityLabel": "Data capacity",
+      "days": "days",
+      "daysLabel": "Duration: {days} days",
+      "durationLabel": "Duration",
+      "selectCapacity": "Select capacity",
+      "selectDuration": "Select duration",
+      "selectedVariant": "Selected",
+      "summary": "📋 Selected plan summary:",
+      "summaryDaily": "{data}GB per day",
+      "summaryDays": "{days} days usage",
+      "summaryPriceRange": "{minPrice} ~ {maxPrice}",
+      "summaryTotal": "{data}GB total",
+      "title": "Select Plan",
+      "variantNotAvailable": "This combination is not available"
+    },
+    "details": {
+      "carrier": "Carrier:",
+      "dataOnly": "Data only",
+      "features": "Key Features",
+      "featuresList": [
+        "Instant activation via QR Code",
+        "",
+        "",
+        "High-speed 5G/4G"
+      ],
+      "networkTech": "Network Technology:",
+      "packageType": "Package type:",
+      "productDescription": "Product Description",
+      "sharing": "Sharing capability:",
+      "sharingYes": "Yes",
+      "specs": "Specifications",
+      "speedAfter": "Speed after data limit:",
+      "timeCalculation": "Time calculation",
+      "timeDescription": "Based on local time - eSIM activates when installed. One day of eSIM usage is calculated from activation until 23:59 in the destination country."
+    },
+    "error": {
+      "fetchFailed": "Failed to load product details.",
+      "noProductFound": "Product not found."
+    },
+    "importantNotes": {
+      "compatibilityNote": "Special note: For SAMSUNG GALAXY S10, S10E, S10+ and Android series before 2020, please contact our customer service to check compatibility.",
+      "compatibilityTitle": "Device Compatibility",
+      "contactSupport": "Contact Support",
+      "notes": [
+        "Please check if your phone supports eSIM before purchasing. Make sure your phone is an international version, not a locked/unlocked version.",
+        "eSIM activation period is 30 days from receiving the QR email.",
+        "We recommend buying more than 1 day than needed to avoid running out of usage days due to time zone differences between countries.",
+        "For SAMSUNG GALAXY S10, S10E, S10+ and Android series before 2020, please contact our customer service to check if the eSIM you choose is compatible",
+        "Using VPN may change network configuration, affecting speed and network access.",
+        "Using VPN may violate carrier regulations, leading to the risk of SIM blocking. We cannot support resolving issues arising from VPN usage."
+      ],
+      "title": "Important Notes",
+      "vpnTitle": "VPN Notice"
+    },
+    "loading": "Loading...",
+    "locale": "en",
+    "prices": {
+      "dealerPrice": "Dealer Price",
+      "priceRangeApprox": "price range approx",
+      "retailPrice": "Retail Price"
+    },
+    "specs": {
+      "country": "Country",
+      "days": "{days} days",
+      "network": "Network"
+    },
+    "tabs": {
+      "details": "Product Details",
+      "notes": "Important Notes",
+      "videoGuide": "Setup Guide"
+    },
+    "videoGuide": {
+      "description": "Watch detailed video instructions on how to install and activate eSIM on your device.",
+      "title": "eSIM Setup Guide",
+      "videoTitle": "eSIM Setup Video Guide"
+    }
+  },
+  "ProductLayout": {
+    "categories": "Categories"
+  },
+  "ProductList": {
+    "loading": "Loading...",
+    "noProducts": "No products found",
+    "price": "Price",
+    "viewDetails": "View details"
+  },
+  "programs": {
+    "apiIntegration": {
+      "benefits": [
+        "Expand your services with diverse connected product options to attract new users and increase engagement.",
+        "Smooth operation with simple, fast and efficient API integration process with our highly skilled and comprehensive team.",
+        "Enhance user experience with convenient and secure mobile data access anytime, anywhere.",
+        "Reach broader target customer audiences through mutual marketing campaigns with common development goals",
+        "Ensure customer satisfaction with we's exclusive, reliable eSim/SIM products and 24/7 multilingual customer care service."
+      ],
+      "description": "Integrate we's solutions into your platform, providing product options to diversify choices for your users. Enhance user experience, attract new customers and benefit from mutual marketing opportunities.",
+      "modalDescription": "we is seeking partnerships with super apps and e-commerce platforms to integrate our solutions and reach a larger user base.",
+      "modalTitle": "Seamless API integration, smooth operation to diversify services for your business",
+      "title": "API Integration Partners"
+    },
+    "distribution": {
+      "benefits": [
+        "Competitive wholesale prices to maximize profits, expand services and attract new customers for you.",
+        "Dedicated support from expert team to help you understand customers, boost sales and maximize your profits.",
+        "Ensure customer satisfaction with we's exclusive, reliable eSim/SIM products and 24/7 multilingual customer care service.",
+        "Exclusive value with advanced eSim/SIM solutions dedicated to your customers."
+      ],
+      "description": "Expand your service offerings and attract new customers with we's exclusive eSim/SIM solutions. Enjoy competitive pricing with large profit margins, dedicated support team and personalized wholesale programs according to needs.",
+      "modalDescription": "we is seeking agents, tour guides, travel companies or any partners capable of distributing we's eSim/SIM to larger user bases.",
+      "modalTitle": "Expand your reach and revenue with we!",
+      "title": "Distribution Partners"
+    },
+    "learnMore": "Learn more",
+    "marketing": {
+      "benefits": [
+        "Commission up to 20% for each order corresponding to revenue levels along with other attractive physical and cash rewards.",
+        "Provide unique value to your audience with customized personal discount codes, creating differentiation for your content channels compared to other peers.",
+        "Dedicated support team with help from experienced experts, ready to answer your questions, provide guidance and necessary materials.",
+        "Fast and convenient payment because we always understands and respects our partners."
+      ],
+      "description": "Maximize your passive income with we's competitive commission affiliate program. Save time with ready-made marketing materials and we's 24/7 customer care team helps you save consulting resources.",
+      "modalDescription": "we is seeking affiliate marketing partners such as KOLs, KOCs, bloggers, influencers or content creators of any scale, industry and follower count to help we spread high-performance eSim/SIM solutions to potential customers.",
+      "modalTitle": "Breakthrough unlimited passive income with we's high-conversion affiliate program.",
+      "title": "Marketing Partners"
+    },
+    "telecom": {
+      "benefits": [
+        "Optimize complex operating costs while still ensuring target revenue.",
+        "Customize your eSIM services to suit target markets and existing services to promote differentiation and competitiveness with other competitors.",
+        "Commitment to always adapt to eSIM innovation through developing user-appropriate features, with future partnerships",
+        "24/7 customer care team with multilingual support capabilities and specialized training in travel."
+      ],
+      "description": "we is seeking MNOs/MVNOs to provide customers with more types of higher quality eSIM/SIM products. Join we to expand your customer market with our platform reaching tens of millions of traffic.",
+      "modalDescription": "we is seeking MNOs/MVNOs to provide customers with more types of higher quality eSIM/SIM products. Join we to expand your customer market with our platform reaching tens of millions of traffic.",
+      "modalTitle": "Optimize operating costs and expand international markets with we!",
+      "title": "Telecom Partners"
+    },
+    "title": "Explore partnership programs with we below:"
+  },
+  "Register": {
+    "aria": {
+      "form": "Registration form",
+      "section": "Account registration section"
+    },
+    "breadcrumb": {
+      "account": "Account",
+      "home": "Home",
+      "register": "Register"
+    },
+    "form": {
+      "email_label": "Email",
+      "email_placeholder": "Enter your email address",
+      "first_name_label": "First Name",
+      "first_name_placeholder": "Enter your first name",
+      "last_name_label": "Last Name",
+      "last_name_placeholder": "Enter your last name",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "phone_label": "Phone Number",
+      "phone_placeholder": "Enter your phone number",
+      "submit": "Register",
+      "title": "Registration Information"
+    },
+    "login_link": "Login now",
+    "login_prompt": "Already have an account?",
+    "title": "Register an Account"
+  },
+  "SearchBanner": {
+    "checkDeviceLink": "Here",
+    "checkDeviceText": "Check if your device supports eSIM",
+    "countryPlaceholder": "Country name",
+    "daysPlaceholder": "Number of days",
+    "heading": "Find the best SIM for your destination!"
+  },
+  "Sidebar": {
+    "categories": "Categories",
+    "close": "Close",
+    "eSim": "eSIM",
+    "physicalSim": "Physical SIM",
+    "productFilter": "Product Filter",
+    "selectContinent": "Select Continent",
+    "selectCountry": "Select Country",
+    "simType": "Select Type"
+  },
+  "Simvatly": {
+    "locale": "en",
+    "product": {
+      "addToCart": "View details",
+      "price": "Price:"
+    },
+    "tabs": {
+      "africa": "Africa",
+      "all": "All",
+      "antarctica": "Antarctica",
+      "asia": "Asia",
+      "australia": "Australia",
+      "europe": "Europe",
+      "north_america": "North America",
+      "south_america": "South America"
+    },
+    "title": "Physical SIM Products",
+    "viewAll": "View all"
+  },
+  "supportedDevices": {
+    "Apple": {
+      "AppleWatch": [
+        "Apple Watch Series 10",
+        "Apple Watch Series 3, 4, 5, 6, 7, 8, 9",
+        "Apple Watch Ultra, Ultra 2, Ultra 3",
+        "Apple Watch SE, SE 2, SE 3",
+        "Apple Watch Nike, Nike+, Hermes, Edition"
+      ],
+      "iPad": [
+        "iPad Air (3rd, 4th, 5th, 6th generation)",
+        "iPad Pro (1st, 2nd, 3rd, 4th, 5th, 6th, 7th generation)",
+        "iPad (7th, 8th, 9th, 10th, 11th generation)",
+        "iPad Mini (5th, 6th, 7th generation)"
+      ],
+      "iPhone": [
+        "iPhone 17, 17 Plus, 17 Pro, 17 Pro Max (2025)",
+        "iPhone 16, 16 Plus, 16 Pro, 16 Pro Max",
+        "iPhone 15, 15 Plus, 15 Pro, 15 Pro Max",
+        "iPhone 14, 14 Plus, 14 Pro, 14 Pro Max",
+        "iPhone 13, 13 Mini, 13 Pro, 13 Pro Max",
+        "iPhone 12, 12 Mini, 12 Pro, 12 Pro Max",
+        "iPhone 11, 11 Pro, 11 Pro Max",
+        "iPhone XS, XS Max, XR",
+        "iPhone SE (2020), iPhone SE (2022)"
+      ]
+    },
+    "Google": {
+      "Pixel": [
+        "Pixel 10, 10 Pro, 10 Pro XL, 10a (2025)",
+        "Pixel 9, 9 Pro, 9 Pro XL, 9a",
+        "Pixel 8, 8 Pro, 8a",
+        "Pixel 7, 7 Pro, 7a",
+        "Pixel 6, 6 Pro, 6a",
+        "Pixel 5, 5a",
+        "Pixel 4, 4 XL, 4a",
+        "Pixel 3, 3 XL, 3a, 3a XL",
+        "Pixel 2, 2 XL (Google Fi only)",
+        "Pixel Fold"
+      ],
+      "PixelWatch": ["Pixel Watch 3 (2025)", "Pixel Watch 2", "Pixel Watch"]
+    },
+    "Huawei": {
+      "Mate": [
+        "Mate 70 Pro, Mate 70 (2025)",
+        "Mate 60 Pro, Mate 60",
+        "Mate 50 Pro, Mate 50",
+        "Mate 40 Pro, Mate 40"
+      ],
+      "P": [
+        "P70 Pro, P70 (2025)",
+        "P60 Pro, P60",
+        "P50, P50 Pro (not P50 Pro+)",
+        "P40, P40 Pro (not P40 Pro+)"
+      ]
+    },
+    "Oppo": {
+      "A": ["A56s 5G", "A55s 5G"],
+      "Find": [
+        "Find X9, X9 Pro (2025)",
+        "Find X8, X8 Pro (2025)",
+        "Find X7, X7 Ultra",
+        "Find X6, X6 Pro",
+        "Find X5, X5 Pro",
+        "Find X3 Pro",
+        "Find N3, N3 Flip"
+      ],
+      "Reno": [
+        "Reno 15, 15 Pro (2025)",
+        "Reno 14, 14 Pro (2025)",
+        "Reno 11, 11 Pro",
+        "Reno 10, 10 Pro",
+        "Reno 6 Pro 5G",
+        "Reno 5A"
+      ]
+    },
+    "Others": {
+      "Motorola": [
+        "Razr 50, Razr 50 Ultra (2025)",
+        "Razr 2019, Razr 5G, Razr 40, Razr 40 Ultra, Razr+",
+        "Edge+ (2020), Edge 40 Pro",
+        "Moto G54, G55 5G, G53J 5G, G52J 5G, G52J 5G II"
+      ],
+      "Nokia": ["X40 (2025)", "X30", "XR21 (select regions)", "G60"],
+      "OnePlus": [
+        "OnePlus 14, 14 Pro (2025)",
+        "OnePlus 13, 12, 12R, 11",
+        "OnePlus 9 Pro"
+      ],
+      "Others": [
+        "Honor Magic6 Pro, Magic5 Pro, Magic4 Pro, 90",
+        "Fairphone 5",
+        "Fairphone 4",
+        "HAMMER Explorer PRO, Blade 3, Blade 5G",
+        "myPhone NOW eSIM",
+        "Sharp AQUOS R9, R9 Pro, Sense8, Sense8 Plus (2025)",
+        "Sharp AQUOS R8, R8 Pro, Sense7, Sense7 Plus, Wish3",
+        "Rakuten Mini, Big, Big-S, Hand, Hand 5G",
+        "DOOGEE V30",
+        "NUU X5",
+        "Gemini PDA"
+      ],
+      "Vivo": ["X300 Ultra (2025)", "X200 Ultra (2025)", "X100, X100 Pro"],
+      "Xiaomi": [
+        "Xiaomi 15, 15 Pro (2025)",
+        "Xiaomi 14, 14 Pro",
+        "Xiaomi 13, 13 Pro, 13 Lite, 13T Pro",
+        "Xiaomi 12T Pro",
+        "Redmi Note 14 Pro",
+        "Redmi Note 13 Pro"
+      ]
+    },
+    "Samsung": {
+      "FoldFlip": [
+        "Galaxy Z Fold 7, Z Flip 7 (2025)",
+        "Galaxy Z Fold 6, Z Flip 6",
+        "Galaxy Z Fold 5, Z Flip 5",
+        "Galaxy Z Fold 4, Z Flip 4",
+        "Galaxy Z Fold 3, Z Flip 3",
+        "Galaxy Z Fold 2, Z Flip"
+      ],
+      "Galaxy": [
+        "Galaxy S26, S26+, S26 Ultra (2026)",
+        "Galaxy S25, S25+, S25 Ultra (2025)",
+        "Galaxy S24, S24+, S24 Ultra",
+        "Galaxy S23, S23+, S23 Ultra",
+        "Galaxy S22, S22+, S22 Ultra",
+        "Galaxy S21, S21+, S21 Ultra (select models)",
+        "Galaxy S20, S20+, S20 Ultra (select models)",
+        "Galaxy A56 5G (select regions)",
+        "Galaxy A55 5G (select regions)",
+        "Galaxy A54 5G (SCG21, SC-53D, SM-A546B/DS, SM-A546S, SM-A546U1)"
+      ],
+      "Note": ["Galaxy Note 20, Note 20 Ultra"]
+    },
+    "Sony": {
+      "Xperia": [
+        "Xperia 1 VII, 5 VII (2025)",
+        "Xperia 1 VI, 5 VI",
+        "Xperia 1 V, 5 V",
+        "Xperia 1 IV, 5 IV",
+        "Xperia 10 V",
+        "Xperia 10 IV",
+        "Xperia 10 III Lite",
+        "Xperia Ace III"
+      ]
+    }
+  },
+  "warningNotes": {
+    "Apple": [
+      "iPhones with dual physical SIM slots do not support eSIM. Please check Settings > Cellular (Mobile Data) to ensure there is an 'Add eSIM' option.",
+      "All iPhones purchased from China, Hong Kong, or Macau do NOT support eSIM."
+    ],
+    "description": "The following {brand} devices do not support eSIM:",
+    "Google": [
+      "Google Pixel 3 purchased from Australia, Japan, Taiwan, or with carrier services from the USA or Canada (except Sprint and Google Fi services).",
+      "Google Pixel 3a purchased in Japan, Southeast Asia, or with Verizon services."
+    ],
+    "label": "*Note:*",
+    "Samsung": [
+      "All Samsung S20 FE & S21 FE.",
+      "All Samsung devices purchased from China, Hong Kong, Macau, and Taiwan.",
+      "S20/S21, Galaxy Z Flip 5G, Note 20 Ultra, Z Fold 2, Galaxy S21 5G, Galaxy S21+ 5G, Galaxy S21 Ultra 5G, S20, Galaxy Z Fold 2, Galaxy Z Fold 5 purchased from the USA.",
+      "Most Samsung Galaxy devices purchased from South Korea do not support eSIM (except Galaxy S23, S23+, S23 Ultra, Z Flip4, Z Fold4, Z Flip5, Z Fold5, & A54 5G)."
+    ]
+  },
+  "warningSection": {
+    "contactNote": "To confirm whether your phone supports eSIM, you can contact the place where you purchased the device for the most accurate information.",
+    "description": "Please ensure your phone supports eSIM before purchasing. The information provided below is for reference only, and we are not responsible for any changes to this information. <strong>We will not issue refunds for any phones that do not support eSIM, including the following cases:</strong>",
+    "list": [
+      "Some dual physical SIM phones do not support eSIM.",
+      "Phones locked to a specific network (under long-term carrier contracts).",
+      "Some phone models purchased in certain countries, refer to the table below."
+    ],
+    "title": "Important Notice"
+  }
+}

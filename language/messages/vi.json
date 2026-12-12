@@ -1,0 +1,1061 @@
+{
+  "cart": {
+    "actions": {
+      "addedToCart": "Đã thêm với giỏ hàng, vào giỏ hàng để tiền hành thanh toán",
+      "checkout": "Tiến hành thanh toán",
+      "continueShopping": "← Tiếp tục mua sắm",
+      "remove": "Xóa sản phẩm"
+    },
+    "breadcrumb": {
+      "cart": "Giỏ hàng ({count} sản phẩm)",
+      "home": "Trang chủ"
+    },
+    "empty": {
+      "description": "Tiếp tục mua sắm",
+      "title": "Giỏ hàng của bạn đang trống"
+    },
+    "orderNote": {
+      "label": "Ghi chú đơn hàng (tùy chọn)",
+      "placeholder": "Nhập ghi chú cho đơn hàng của bạn..."
+    },
+    "product": {
+      "country": "Thái Lan",
+      "data": "{data}",
+      "days": "{days} ngày",
+      "discount": "-{percent}%"
+    },
+    "security": {
+      "description": "Thông tin của bạn được bảo mật",
+      "title": "Thanh toán an toàn"
+    },
+    "summary": {
+      "discount": "Giảm giá:",
+      "shipping": "Phí vận chuyển:",
+      "shippingFree": "Miễn phí",
+      "subtotal": "Tạm tính:",
+      "title": "Tóm tắt đơn hàng",
+      "total": "Tổng cộng:"
+    },
+    "title": "Giỏ hàng của bạn"
+  },
+  "checkout": {
+    "alerts": {
+      "fillAllRequiredFields": "Vui lòng điền đầy đủ các trường bắt buộc",
+      "selectPaymentMethod": "Vui lòng chọn phương thức thanh toán"
+    },
+    "discount": {
+      "code": "CODE10",
+      "title": "Giảm giá"
+    },
+    "orderNotes": {
+      "optional": "Tùy chọn",
+      "placeholder": "Nhập ghi chú (nếu có)",
+      "title": "Ghi chú đơn hàng"
+    },
+    "orderSummary": {
+      "quantity": "Số lượng: {quantity}",
+      "subtotal": "Tạm tính",
+      "title": "Tóm tắt đơn hàng",
+      "total": "Tổng cộng"
+    },
+    "payment": {
+      "digitalPayment": {
+        "description": "Quét mã QR để thanh toán nhanh chóng và an toàn",
+        "title": "Thanh toán QR"
+      },
+      "title": "Phương thức thanh toán"
+    },
+    "paymentInfo": "Thông tin thanh toán",
+    "personalInfo": {
+      "address": "Địa chỉ",
+      "addressPlaceholder": "Nhập địa chỉ giao hàng",
+      "email": "Email",
+      "emailPlaceholder": "Nhập email của bạn",
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "phone": "Số điện thoại",
+      "phonePlaceholder": "Nhập số điện thoại",
+      "required": "*"
+    },
+    "submitOrder": "Đặt hàng",
+    "support": {
+      "email": "Email: simhubglobal2022@gmail.com",
+      "phone": "Điện thoại: 0344535812",
+      "title": "Hỗ trợ khách hàng"
+    },
+    "title": "Thanh toán",
+    "vat": {
+      "description": "Giá đã bao gồm VAT. Nếu bạn cần xuất hóa đơn VAT, vui lòng liên hệ",
+      "link": "bộ phận hỗ trợ",
+      "note": "sau khi đặt hàng.",
+      "title": "Thông tin VAT"
+    }
+  },
+  "Esim": {
+    "locale": "vi",
+    "product": {
+      "addToCart": "Xem chi tiết",
+      "price": "Giá:"
+    },
+    "tabs": {
+      "africa": "Châu Phi",
+      "all": "Tất cả",
+      "antarctica": "Châu Nam Cực",
+      "asia": "Châu Á",
+      "australia": "Châu Úc",
+      "europe": "Châu Âu",
+      "north_america": "Bắc Mỹ",
+      "south_america": "Nam Mỹ"
+    },
+    "title": "Sản phẩm Esim",
+    "viewAll": "Xem tất cả"
+  },
+  "ESimGuide": {
+    "android": {
+      "image_alt": "Hướng dẫn kiểm tra thiết bị Android có hỗ trợ eSIM hay không",
+      "no_esim": {
+        "description": "Hãy thử tìm",
+        "description_part2": "phù hợp với bạn tại đây.",
+        "link_text": "SIM du lịch vật lý",
+        "title": "Thiết bị của bạn không hỗ trợ eSIM?"
+      },
+      "section_title": "Đối với hệ điều hành Android",
+      "step1": {
+        "instructions": {
+          "connections_path": "Cài đặt > Kết nối",
+          "step1": "Vào phần"
+        },
+        "label": "Bước 1"
+      },
+      "step2": {
+        "instructions": {
+          "add_mobile_plan": "Thêm gói di động",
+          "sim_manager": "Quản lý SIM",
+          "step1": "Kiểm tra phần",
+          "step1_part2": ". Nếu có mục",
+          "step1_part3": ", điện thoại của bạn hỗ trợ eSIM."
+        },
+        "label": "Bước 2"
+      }
+    },
+    "header": "Hướng dẫn kiểm tra thiết bị của bạn có hỗ trợ eSIM không",
+    "ios": {
+      "no_esim": {
+        "description": "Hãy thử tìm",
+        "description_part2": "phù hợp với bạn tại đây.",
+        "link_text": "SIM du lịch vật lý",
+        "title": "Thiết bị của bạn không hỗ trợ eSIM?"
+      },
+      "section_title": "Đối với hệ điều hành iOS (iPhone, iPad)",
+      "step1": {
+        "description": "Nếu thiết bị bị khóa mạng, bạn không thể sử dụng eSIM mua từ .",
+        "image_alt": "Hướng dẫn kiểm tra thiết bị iOS có bị khóa mạng (Carrier Lock) hay không",
+        "instructions": {
+          "above": "phía trên",
+          "carrier_lock": "Khóa mạng",
+          "model_name": "Tên kiểu máy",
+          "no_sim_restrictions": "“Không giới hạn SIM”",
+          "settings_path": "Cài đặt > Cài đặt chung > Giới thiệu",
+          "step1": "Vào phần",
+          "step2": "Kiểm tra mục",
+          "step2_part2": "và đối chiếu với danh sách máy hỗ trợ eSIM ở",
+          "step3": "Kiểm tra mục",
+          "step3_part2": ". Nếu có dòng",
+          "step3_part3": ", thiết bị của bạn không bị khóa mạng."
+        },
+        "title": "Bước 1: Đảm bảo thiết bị của bạn không bị khóa mạng (Carrier Lock)",
+        "warning": "iPhone bị khóa mạng chỉ có thể nghe gọi bằng SIM của một nhà mạng duy nhất và bị ràng buộc bởi hợp đồng sử dụng."
+      },
+      "step2": {
+        "image_alt": "Hướng dẫn kiểm tra thiết bị iOS có hỗ trợ eSIM hay không",
+        "instructions": {
+          "add_cellular_plan": "“Thêm gói cước mạng”",
+          "add_esim": "“Thêm eSIM”",
+          "cellular_path": "Cài đặt > Di động",
+          "step1": "Vào phần",
+          "step2": "Kiểm tra mục SIM. Nếu có dòng",
+          "step2_part2": "(Add eSIM) hoặc",
+          "step2_part3": "(Add Cellular Plan), thiết bị của bạn hỗ trợ eSIM."
+        },
+        "title": "Bước 2: Kiểm tra thiết bị có hỗ trợ eSIM hay không"
+      }
+    },
+    "meta": {
+      "description": "Tìm hiểu cách kiểm tra thiết bị iOS hoặc Android của bạn có hỗ trợ eSIM hay không với hướng dẫn chi tiết từ . Xem các bước kiểm tra khóa mạng và khả năng hỗ trợ eSIM.",
+      "keywords": "eSIM, kiểm tra eSIM, iOS eSIM, Android eSIM, , SIM du lịch, hướng dẫn eSIM"
+    },
+    "title": "Hướng dẫn kiểm tra thiết bị hỗ trợ eSIM"
+  },
+  "EsimInfo": {
+    "description": "eSIM là công nghệ mới vô cùng tiện lợi, cho phép bạn mua và sử dụng gói cước internet mọi lúc mọi nơi mà không cần phải tháo lắp thẻ SIM.",
+    "sections": {
+      "check_esim_support": {
+        "description": "Đầu tiên, kiểm tra xem thiết bị của mình có hỗ trợ eSIM không",
+        "link": "tại đây",
+        "title": "Điện thoại hỗ trợ eSIM"
+      },
+      "easy_setup": {
+        "description": "eSIM sẽ được gửi ngay qua email. Chỉ trong vài bước đơn giản, bạn đã có thể sử dụng internet với eSIM  chúng tôi!",
+        "title": "Cài đặt eSIM dễ dàng"
+      },
+      "online_payment": {
+        "description": "Thanh toán mua eSIM dễ dàng với đa dạng hình thức thanh toán",
+        "title": "Thanh toán online"
+      }
+    },
+    "title": "eSIM là gì và hoạt động ra sao?"
+  },
+  "esimSupportModal": {
+    "header": {
+      "closeAriaLabel": "Close modal",
+      "title": "Check eSIM Supported Devices"
+    },
+    "method1": {
+      "title": "Method 1: Quick Lookup in the List Below"
+    },
+    "method2": {
+      "description": "Check if your device supports eSIM by following <a>these steps.</a>",
+      "title": "Method 2: Check on Your Device"
+    },
+    "physicalSim": {
+      "description": "Try finding a physical SIM compatible with your device <a>here!</a>",
+      "title": "Your Device Doesn't Support eSIM?"
+    },
+    "supportedDevices": {
+      "Apple": {
+        "AppleWatch": [
+          "Apple Watch Series 10",
+          "Apple Watch Series 3, 4, 5, 6, 7, 8, 9",
+          "Apple Watch Ultra, Ultra 2, Ultra 3",
+          "Apple Watch SE, SE 2, SE 3",
+          "Apple Watch Nike, Nike+, Hermes, Edition"
+        ],
+        "iPad": [
+          "iPad Air (3rd, 4th, 5th, 6th generation)",
+          "iPad Pro (1st, 2nd, 3rd, 4th, 5th, 6th, 7th generation)",
+          "iPad (7th, 8th, 9th, 10th, 11th generation)",
+          "iPad Mini (5th, 6th, 7th generation)"
+        ],
+        "iPhone": [
+          "iPhone 17, 17 Plus, 17 Pro, 17 Pro Max (2025)",
+          "iPhone 16, 16 Plus, 16 Pro, 16 Pro Max",
+          "iPhone 15, 15 Plus, 15 Pro, 15 Pro Max",
+          "iPhone 14, 14 Plus, 14 Pro, 14 Pro Max",
+          "iPhone 13, 13 Mini, 13 Pro, 13 Pro Max",
+          "iPhone 12, 12 Mini, 12 Pro, 12 Pro Max",
+          "iPhone 11, 11 Pro, 11 Pro Max",
+          "iPhone XS, XS Max, XR",
+          "iPhone SE (2020), iPhone SE (2022)"
+        ]
+      },
+      "Google": {
+        "Pixel": [
+          "Pixel 10, 10 Pro, 10 Pro XL, 10a (2025)",
+          "Pixel 9, 9 Pro, 9 Pro XL, 9a",
+          "Pixel 8, 8 Pro, 8a",
+          "Pixel 7, 7 Pro, 7a",
+          "Pixel 6, 6 Pro, 6a",
+          "Pixel 5, 5a",
+          "Pixel 4, 4 XL, 4a",
+          "Pixel 3, 3 XL, 3a, 3a XL",
+          "Pixel 2, 2 XL (Google Fi only)",
+          "Pixel Fold"
+        ],
+        "PixelWatch": ["Pixel Watch 3 (2025)", "Pixel Watch 2", "Pixel Watch"]
+      },
+      "Huawei": {
+        "Mate": [
+          "Mate 70 Pro, Mate 70 (2025)",
+          "Mate 60 Pro, Mate 60",
+          "Mate 50 Pro, Mate 50",
+          "Mate 40 Pro, Mate 40"
+        ],
+        "P": [
+          "P70 Pro, P70 (2025)",
+          "P60 Pro, P60",
+          "P50, P50 Pro (not P50 Pro+)",
+          "P40, P40 Pro (not P40 Pro+)"
+        ]
+      },
+      "Oppo": {
+        "A": ["A56s 5G", "A55s 5G"],
+        "Find": [
+          "Find X9, X9 Pro (2025)",
+          "Find X8, X8 Pro (2025)",
+          "Find X7, X7 Ultra",
+          "Find X6, X6 Pro",
+          "Find X5, X5 Pro",
+          "Find X3 Pro",
+          "Find N3, N3 Flip"
+        ],
+        "Reno": [
+          "Reno 15, 15 Pro (2025)",
+          "Reno 14, 14 Pro (2025)",
+          "Reno 11, 11 Pro",
+          "Reno 10, 10 Pro",
+          "Reno 6 Pro 5G",
+          "Reno 5A"
+        ]
+      },
+      "Others": {
+        "Motorola": [
+          "Razr 50, Razr 50 Ultra (2025)",
+          "Razr 2019, Razr 5G, Razr 40, Razr 40 Ultra, Razr+",
+          "Edge+ (2020), Edge 40 Pro",
+          "Moto G54, G55 5G, G53J 5G, G52J 5G, G52J 5G II"
+        ],
+        "Nokia": ["X40 (2025)", "X30", "XR21 (select regions)", "G60"],
+        "OnePlus": [
+          "OnePlus 14, 14 Pro (2025)",
+          "OnePlus 13, 12, 12R, 11",
+          "OnePlus 9 Pro"
+        ],
+        "Others": [
+          "Honor Magic6 Pro, Magic5 Pro, Magic4 Pro, 90",
+          "Fairphone 5",
+          "Fairphone 4",
+          "HAMMER Explorer PRO, Blade 3, Blade 5G",
+          "myPhone NOW eSIM",
+          "Sharp AQUOS R9, R9 Pro, Sense8, Sense8 Plus (2025)",
+          "Sharp AQUOS R8, R8 Pro, Sense7, Sense7 Plus, Wish3",
+          "Rakuten Mini, Big, Big-S, Hand, Hand 5G",
+          "DOOGEE V30",
+          "NUU X5",
+          "Gemini PDA"
+        ],
+        "Vivo": ["X300 Ultra (2025)", "X200 Ultra (2025)", "X100, X100 Pro"],
+        "Xiaomi": [
+          "Xiaomi 15, 15 Pro (2025)",
+          "Xiaomi 14, 14 Pro",
+          "Xiaomi 13, 13 Pro, 13 Lite, 13T Pro",
+          "Xiaomi 12T Pro",
+          "Redmi Note 14 Pro",
+          "Redmi Note 13 Pro"
+        ]
+      },
+      "Samsung": {
+        "FoldFlip": [
+          "Galaxy Z Fold 7, Z Flip 7 (2025)",
+          "Galaxy Z Fold 6, Z Flip 6",
+          "Galaxy Z Fold 5, Z Flip 5",
+          "Galaxy Z Fold 4, Z Flip 4",
+          "Galaxy Z Fold 3, Z Flip 3",
+          "Galaxy Z Fold 2, Z Flip"
+        ],
+        "Galaxy": [
+          "Galaxy S26, S26+, S26 Ultra (2026)",
+          "Galaxy S25, S25+, S25 Ultra (2025)",
+          "Galaxy S24, S24+, S24 Ultra",
+          "Galaxy S23, S23+, S23 Ultra",
+          "Galaxy S22, S22+, S22 Ultra",
+          "Galaxy S21, S21+, S21 Ultra (select models)",
+          "Galaxy S20, S20+, S20 Ultra (select models)",
+          "Galaxy A56 5G (select regions)",
+          "Galaxy A55 5G (select regions)",
+          "Galaxy A54 5G (SCG21, SC-53D, SM-A546B/DS, SM-A546S, SM-A546U1)"
+        ],
+        "Note": ["Galaxy Note 20, Note 20 Ultra"]
+      },
+      "Sony": {
+        "Xperia": [
+          "Xperia 1 VII, 5 VII (2025)",
+          "Xperia 1 VI, 5 VI",
+          "Xperia 1 V, 5 V",
+          "Xperia 1 IV, 5 IV",
+          "Xperia 10 V",
+          "Xperia 10 IV",
+          "Xperia 10 III Lite",
+          "Xperia Ace III"
+        ]
+      }
+    },
+    "warningNotes": {
+      "Apple": [
+        "iPhones with dual physical SIM slots do not support eSIM. Please check Settings > Cellular (Mobile Data) to ensure there is an 'Add eSIM' option.",
+        "All iPhones purchased from China, Hong Kong, or Macau do NOT support eSIM."
+      ],
+      "description": "The following {brand} devices do not support eSIM:",
+      "Google": [
+        "Google Pixel 3 purchased from Australia, Japan, Taiwan, or with carrier services from the USA or Canada (except Sprint and Google Fi services).",
+        "Google Pixel 3a purchased in Japan, Southeast Asia, or with Verizon services."
+      ],
+      "label": "*Note:*",
+      "Samsung": [
+        "All Samsung S20 FE & S21 FE.",
+        "All Samsung devices purchased from China, Hong Kong, Macau, and Taiwan.",
+        "S20/S21, Galaxy Z Flip 5G, Note 20 Ultra, Z Fold 2, Galaxy S21 5G, Galaxy S21+ 5G, Galaxy S21 Ultra 5G, S20, Galaxy Z Fold 2, Galaxy Z Fold 5 purchased from the USA.",
+        "Most Samsung Galaxy devices purchased from South Korea do not support eSIM (except Galaxy S23, S23+, S23 Ultra, Z Flip4, Z Fold4, Z Flip5, Z Fold5, & A54 5G)."
+      ]
+    },
+    "warningSection": {
+      "contactNote": "To confirm whether your phone supports eSIM, you can contact the place where you purchased the device for the most accurate information.",
+      "description": "Please ensure your phone supports eSIM before purchasing. The information provided below is for reference only, and we are not responsible for any changes to this information. <strong>We will not issue refunds for any phones that do not support eSIM, including the following cases:</strong>",
+      "list": [
+        "Some dual physical SIM phones do not support eSIM.",
+        "Phones locked to a specific network (under long-term carrier contracts).",
+        "Some phone models purchased in certain countries, refer to the table below."
+      ],
+      "title": "Important Notice"
+    }
+  },
+  "ESimSupportModal": {
+    "closeButtonAriaLabel": "Đóng",
+    "method1": {
+      "title": "Cách 1: Tra cứu nhanh theo danh sách bên dưới"
+    },
+    "method2": {
+      "description": "Kiểm tra thiết bị của bạn có hỗ trợ eSIM hay không và có bị khóa mạng không theo các bước sau:",
+      "physicalSimLink": "Tìm SIM vật lý phù hợp tại đây",
+      "physicalSimText": "Thiết bị của bạn không hỗ trợ eSIM?",
+      "steps": [
+        "Truy cập <strong>Cài đặt</strong> > <strong>Di động</strong> (hoặc <strong>Kết nối</strong> trên Android) > <strong>Quản lý SIM</strong>.",
+        "Tìm tùy chọn <strong>Thêm eSIM</strong> hoặc <strong>Thêm gói di động</strong>. Nếu có, thiết bị hỗ trợ eSIM.",
+        "Kiểm tra <strong>EID</strong> trong <strong>Cài đặt</strong> > <strong>Giới thiệu</strong> hoặc quay số <strong>*#06#</strong>. Nếu EID xuất hiện, thiết bị hỗ trợ eSIM.",
+        "Liên hệ nhà mạng để xác nhận thiết bị không bị khóa mạng."
+      ],
+      "title": "Cách 2: Kiểm tra trên thiết bị của bạn"
+    },
+    "notesLabel": "Lưu Ý",
+    "supportedDevices": {
+      "Apple": {
+        "notes": [
+          "iPhones phiên bản 2 SIM vật lý không hỗ trợ eSIM. Kiểm tra Cài đặt > Di động > Thêm eSIM.",
+          "Tất cả iPhones mua từ Trung Quốc, Hồng Kông, Macau KHÔNG hỗ trợ eSIM, trừ iPhone 13 Mini, iPhone 12 Mini, iPhone SE (2020), iPhone XS."
+        ]
+      },
+      "Google": {
+        "notes": [
+          "Pixel 3 mua từ Úc, Nhật, Đài Loan, hoặc với nhà mạng Mỹ/Canada (trừ Sprint, Google Fi) không hỗ trợ eSIM.",
+          "Pixel 3a mua tại Nhật, Đông Nam Á, hoặc với Verizon không hỗ trợ eSIM."
+        ]
+      },
+      "Huawei": {
+        "notes": [
+          "Tất cả Huawei mua từ Trung Quốc không hỗ trợ eSIM.",
+          "P40 Pro+, P50 Pro+ không hỗ trợ eSIM."
+        ]
+      },
+      "Oppo": {
+        "notes": [
+          "Dòng Oppo Lite không hỗ trợ eSIM.",
+          "Kiểm tra EID trong Cài đặt > Giới thiệu điện thoại để xác nhận eSIM."
+        ]
+      },
+      "Others": {
+        "notes": [
+          "Một số thiết bị có thể không hỗ trợ eSIM tùy khu vực hoặc nhà mạng.",
+          "Liên hệ nhà sản xuất để xác nhận eSIM cho thiết bị cụ thể."
+        ]
+      },
+      "Samsung": {
+        "notes": [
+          "Tất cả Samsung S20 FE, S21 FE không hỗ trợ eSIM.",
+          "Samsung mua từ Trung Quốc, Hồng Kông, Macau, Đài Loan KHÔNG hỗ trợ eSIM.",
+          "S20/S21, Z Flip 5G, Note 20 Ultra, Z Fold 2 mua từ Mỹ không hỗ trợ eSIM.",
+          "Hầu hết Samsung mua từ Hàn Quốc không hỗ trợ eSIM, trừ S23, S23+, S23 Ultra, Z Flip4, Z Fold4, Z Flip5, Z Fold5, A54 5G."
+        ]
+      },
+      "Sony": {
+        "notes": [
+          "Không phải tất cả Xperia đều hỗ trợ eSIM. Kiểm tra thông số kỹ thuật."
+        ]
+      }
+    },
+    "title": "Kiểm Tra Thiết Bị Hỗ Trợ eSIM",
+    "warningSection": {
+      "contactNote": "Để kiểm tra chắc chắn, hãy liên hệ nơi bạn mua thiết bị để xác nhận thông tin chính xác nhất.",
+      "description": "Vui lòng đảm bảo điện thoại của bạn hỗ trợ eSIM trước khi mua. Các thông tin dưới đây chỉ mang tính chất tham khảo, chúng tôi không chịu trách nhiệm cho bất kỳ thay đổi thông tin nào nếu có. Chúng tôi sẽ không hoàn tiền cho bất kỳ điện thoại nào không hỗ trợ eSIM, gồm các trường hợp sau:",
+      "list": [
+        "Một số mẫu điện thoại hai SIM vật lý không hỗ trợ eSIM.",
+        "Điện thoại bị khóa mạng cố định (thuê bao ký hợp đồng dài hạn với nhà mạng).",
+        "Một số mẫu điện thoại được mua ở một số quốc gia, xem chi tiết bên dưới."
+      ],
+      "title": "Lưu Ý Quan Trọng"
+    }
+  },
+  "footer": {
+    "categories": {
+      "america": "SIM Châu Mỹ",
+      "asia": "SIM Châu Á",
+      "australia_africa": "SIM Châu Úc - Phi",
+      "europe": "SIM Châu Âu",
+      "title": "Danh Mục Sim"
+    },
+    "contact": {
+      "address": "Địa chỉ: Số 2, Cộng Hoà, Thanh Trì, Hà Nội, Vietnam",
+      "email": "Email",
+      "email_address": "simhubglobal2022@gmail.com",
+      "hotline": "Hotline",
+      "hotline_number_1": "0344535812",
+      "hotline_number_2": "0981633016",
+      "title": "Liên Hệ"
+    },
+    "copyright": "© 2025 {simHub}. Thiết kế bởi {wFourTech}.",
+    "payment_connect": {
+      "bank_alt": "Phương thức thanh toán chuyển khoản ngân hàng",
+      "cod_alt": "Phương thức thanh toán COD",
+      "facebook_alt": "Truy cập trang Facebook của chúng tôi",
+      "title": "Thanh Toán & Kết Nối",
+      "zalo_alt": "Liên hệ với chúng tôi qua Zalo"
+    }
+  },
+  "header": {
+    "closeAriaLabel": "Đóng modal",
+    "title": "Kiểm tra thiết bị hỗ trợ eSIM"
+  },
+  "LoginPage": {
+    "breadcrumb": {
+      "account": "Tài khoản",
+      "home": "Trang chủ",
+      "login": "Đăng nhập"
+    },
+    "forgot_password_link": "Khôi phục mật khẩu",
+    "forgot_password_prompt": "Quên mật khẩu?",
+    "form": {
+      "email_label": "Email",
+      "email_placeholder": "Nhập địa chỉ email của bạn",
+      "password_label": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu của bạn",
+      "submit": "Đăng nhập"
+    },
+    "register_link": "Đăng ký ngay",
+    "register_prompt": "Bạn chưa có tài khoản?",
+    "title": "Đăng nhập"
+  },
+  "meta": {
+    "description": "SIM- eSIM du lịch - simhubglobal.com, SIM giá rẻ và eSIM tại SimHub Global. Kết nối internet nhanh chóng, kích hoạt dễ dàng, phủ sóng toàn cầu cho du khách Việt Nam và quốc tế.",
+    "keywords": "SIM- eSIM du lịch - simhubglobal.com, SIM giá rẻ, eSIM, SIM- eSIM du lịch Việt Nam, eSIM- eSIM du lịch quốc tế, mua SIM online, SIM quốc tế, eSIM Việt Nam, SIM- eSIM du lịch giá rẻ, kích hoạt eSIM, SimHub Global",
+    "title": "SIM- eSIM du lịch - simhubglobal.com, eSIM Giá Rẻ - SimHub Global"
+  },
+  "method1": {
+    "title": "Cách 1: Tra cứu nhanh theo danh sách bên dưới"
+  },
+  "method2": {
+    "description": "Kiểm tra thiết bị của bạn có hỗ trợ eSIM hay không theo <a>các bước sau đây.</a>",
+    "title": "Cách 2: Kiểm tra trên thiết bị của bạn"
+  },
+  "Navigation": {
+    "africa": "Châu Phi",
+    "antarctica": "Nam Cực",
+    "asia": "Châu Á",
+    "australia": "Châu Úc",
+    "austria": "Áo",
+    "belgium": "Bỉ",
+    "bulgaria": "Bulgaria",
+    "cambodia": "Campuchia",
+    "cart": "Giỏ hàng",
+    "chinaMainland": "Trung Quốc Đại Lục",
+    "consultation": "Tư vấn miễn phí eSIM du lịch",
+    "croatia": "Croatia",
+    "cyprus": "Síp",
+    "czechrepublic": "Cộng hòa Séc",
+    "denmark": "Đan Mạch",
+    "eSim": "eSIM",
+    "estonia": "Estonia",
+    "europe": "Châu Âu",
+    "europeRussia": "Châu Âu/Nga",
+    "finland": "Phần Lan",
+    "france": "Pháp",
+    "frenchguiana": "Guiana thuộc Pháp",
+    "germany": "Đức",
+    "gibraltar": "Gibraltar",
+    "greece": "Hy Lạp",
+    "guides": "Hướng dẫn",
+    "home": "Trang chủ",
+    "hongkong": "Hồng Kông",
+    "hungary": "Hungary",
+    "iceland": "Iceland",
+    "india": "Ấn Độ",
+    "indonesia": "Indonesia",
+    "ireland": "Ireland",
+    "italy": "Ý",
+    "japan": "Nhật Bản",
+    "laos": "Lào",
+    "latvia": "Latvia",
+    "liechtenstein": "Liechtenstein",
+    "lithuania": "Lithuania",
+    "login": "Đăng nhập",
+    "luxembourg": "Luxembourg",
+    "macau": "Ma Cao",
+    "malaysia": "Malaysia",
+    "malta": "Malta",
+    "netherlands": "Hà Lan",
+    "northAmerica": "Bắc Mỹ",
+    "norway": "Na Uy",
+    "partnership": "Hợp tác",
+    "physicalSim": "SIM Vật Lý",
+    "poland": "Ba Lan",
+    "portugal": "Bồ Đào Nha",
+    "product": "Sản Phẩm",
+    "promotions": "Ưu đãi",
+    "register": "Đăng ký",
+    "reunion": "Reunion",
+    "romania": "Romania",
+    "russia": "Nga",
+    "singapore": "Singapore",
+    "slovakia": "Slovakia",
+    "slovenia": "Slovenia",
+    "southAmerica": "Nam Mỹ",
+    "southkorea": "Hàn Quốc",
+    "spain": "Tây Ban Nha",
+    "support": "Hỗ trợ 24/7",
+    "sweden": "Thụy Điển",
+    "switzerland": "Thụy Sĩ",
+    "taiwan": "Đài Loan",
+    "thailand": "Thái Lan",
+    "uae": "UAE",
+    "uk": "Vương quốc Anh",
+    "usa": "Hoa Kỳ",
+    "vietnam": "Việt Nam"
+  },
+  "partnership": {
+    "common": {
+      "closeModal": "Đóng",
+      "otherOptions": "Xem thêm các hình thức khác",
+      "ourPartners": "Đối tác của chúng tôi",
+      "whyPartner": "Vì sao bạn nên đồng hành cùng chúng tôi?"
+    },
+    "contact": {
+      "description": "Liên hệ với chúng tôi ngay hôm nay bằng cách điền vào biểu mẫu bên dưới hoặc liên hệ trực tiếp với chúng tôi qua email:",
+      "email": "simhubglobal2022@gmail.com",
+      "emailLabel": "Zalo/Hotline: 0344535812",
+      "form": {
+        "characters": "ký tự",
+        "email": "Email",
+        "emailPlaceholder": "Nhập email",
+        "error": "Không thể gửi tin nhắn. Vui lòng thử lại sau.",
+        "errors": {
+          "emailInvalid": "Email không hợp lệ",
+          "emailRequired": "Vui lòng nhập email",
+          "messageRequired": "Vui lòng nhập lời nhắn",
+          "messageTooLong": "Lời nhắn không được vượt quá 500 ký tự",
+          "messageTooShort": "Lời nhắn phải có ít nhất 10 ký tự",
+          "nameRequired": "Vui lòng nhập họ và tên",
+          "phoneInvalid": "Số điện thoại phải có 10-15 chữ số",
+          "phoneRequired": "Vui lòng nhập số điện thoại"
+        },
+        "errorValidation": "Vui lòng kiểm tra lại thông tin nhập vào.",
+        "message": "Lời nhắn",
+        "messagePlaceholder": "Nhập lời nhắn",
+        "name": "Tên",
+        "namePlaceholder": "Nhập tên",
+        "phone": "Số điện thoại",
+        "phonePlaceholder": "Nhập số điện thoại",
+        "required": "*",
+        "submit": "Gửi yêu cầu",
+        "submitting": "Đang gửi...",
+        "success": "Tin nhắn của bạn đã được gửi thành công!"
+      },
+      "imageAlt": "Liên hệ với chúng tôi",
+      "title": "Bạn đã sẵn sàng trở thành đối tác chiến lược của chúng tôi?"
+    },
+    "hero": {
+      "description": "Dù là đối tác doanh nghiệp hay đối tác cá nhân, dù là đối tác địa phương hay đối tác quốc tế, chúng tôi đều mang đến nhiều cơ hội hợp tác đa dạng để giúp các đối tác mở rộng phạm vi tiếp cận, bứt phá doanh thu và thúc đẩy thành công.",
+      "title": "Đa dạng hóa doanh thu không giới hạn cùng chúng tôi"
+    },
+    "programs": {
+      "apiIntegration": {
+        "benefits": [
+          "Mở rộng dịch vụ của bạn với đa dạng các tùy chọn sản phẩm được kết nối nhằm thu hút người dùng mới và tăng mức độ tương tác.",
+          "Vận hành trơn tru với quy trình tích hợp API đơn giản, nhanh chóng và hiệu quả với đội ngũ kỹ năng cao và toàn diện của chúng tôi.",
+          "Nâng cao trải nghiệm người dùng với khả năng truy cập dữ liệu di động thuận tiện và an toàn mọi lúc mọi nơi.",
+          "Tiếp cận đối tượng khách hàng mục tiêu rộng hơn thông qua các chiến dịch tiếp thị song phương với mục tiêu phát triển chung",
+          "Đảm bảo sự hài lòng của khách hàng với các sản phẩm eSim/SIM độc quyền, đáng tin cậy và dịch vụ chăm sóc khách hàng đa ngôn ngữ 24/7 của chúng tôi."
+        ],
+        "description": "Tích hợp các giải pháp của chúng tôi vào nền tảng của bạn, cung cấp các tùy chọn sản phẩm để đa dạng hóa sự lựa chọn cho người dùng của bạn. Nâng cao trải nghiệm người dùng, thu hút khách hàng mới và hưởng lợi từ các cơ hội Marketing song phương.",
+        "modalDescription": "Chúng tôi đang tìm kiếm sự hợp tác với các siêu ứng dụng và các sàn thương mại điện tử để tích hợp các giải pháp của mình và tiếp cận được một nền tảng người dùng lớn hơn.",
+        "modalTitle": "Tích hợp API liền mạch, vận hành trơn tru để đa dạng hóa dịch vụ cho doanh nghiệp của bạn",
+        "title": "Đối tác tích hợp API"
+      },
+      "distribution": {
+        "benefits": [
+          "Giá bán sỉ cạnh tranh nhằm tối đa hóa lợi nhuận, mở rộng dịch vụ và thu hút khách hàng mới cho bạn.",
+          "Sự hỗ trợ tận tâm từ đội ngũ chuyên gia để giúp bạn hiểu rõ khách hàng, thúc đẩy doanh số bán hàng và tối đa hóa lợi nhuận của mình.",
+          "Đảm bảo sự hài lòng của khách hàng với các sản phẩm eSim/SIM độc quyền, đáng tin cậy và dịch vụ chăm sóc khách hàng đa ngôn ngữ 24/7 của chúng tôi.",
+          "Giá trị độc quyền với các giải pháp eSim/SIM tiên tiến dành riêng cho khách hàng của bạn."
+        ],
+        "description": "Mở rộng dịch vụ cung cấp của bạn và thu hút khách hàng mới bằng các giải pháp eSim/SIM độc quyền của chúng tôi. Tận hưởng mức giá cạnh tranh với biên lợi nhuận lớn, đội ngũ hỗ trợ tận tình và các chương trình bán sỉ được cá nhân hóa theo nhu cầu.",
+        "modalDescription": "Chúng tôi đang tìm kiếm các đại lý, hướng dẫn viên, công ty du lịch hay bất kỳ đối tác nào có khả năng phân phối eSim/SIM của chúng tôi đến tệp người dùng lớn hơn.",
+        "modalTitle": "Mở rộng phạm vi tiếp cận và doanh thu của bạn với chúng tôi!",
+        "title": "Đối tác phân phối"
+      },
+      "learnMore": "Tìm hiểu thêm",
+      "marketing": {
+        "benefits": [
+          "Hoa hồng lên đến 20% cho mỗi đơn hàng tương ứng với các mức doanh thu cùng các phần thưởng hiện vật, hiện kim hấp dẫn khác.",
+          "Cung cấp giá trị độc nhất cho khán giả của bạn bằng các mã giảm giá cá nhân được tùy chỉnh, tạo ra sự khác biệt cho các kênh nội dung của bạn so với các đồng nghiệp khác.",
+          "Đội ngũ hỗ trợ tận tâm với sự trợ giúp của chuyên gia dày dặn kinh nghiệm, sẵn sàng trả lời các câu hỏi của bạn, đưa ra hướng dẫn và các tài liệu cần thiết.",
+          "Thanh toán nhanh chóng và tiện lợi vì chúng tôi luôn thấu hiểu và tôn trọng các đối tác của mình."
+        ],
+        "description": "Tối đa hóa thu nhập thụ động của bạn với chương trình affiliate với mức hoa hồng cạnh tranh của chúng tôi. Tiết kiệm thời gian với các tài liệu tiếp thị được cung cấp sẵn và đội ngũ chăm sóc khách hàng 24/7 của chúng tôi giúp bạn không tốn nguồn lực tư vấn.",
+        "modalDescription": "Chúng tôi đang tìm kiếm các đối tác tiếp thị liên kết như KOL, KOC, blogger, influencer hay các nhà sáng tạo nội dung với bất kể quy mô, ngành nghề và lượng người theo dõi để giúp chúng tôi lan tỏa các giải pháp eSim/SIM hiệu suất cao tới các khách hàng tiềm năng.",
+        "modalTitle": "Bứt phá thu nhập thụ động không giới hạn với chương trình affiliate chuyển đổi cao của chúng tôi.",
+        "title": "Đối tác tiếp thị"
+      },
+      "telecom": {
+        "benefits": [
+          "Tối ưu hóa các chi phí vận hành phức tạp nhưng vẫn đảm bảo được doanh thu mục tiêu.",
+          "Tùy chỉnh các dịch vụ eSIM của bạn sao cho phù hợp với thị trường mục tiêu và các dịch vụ hiện có nhằm thúc đẩy sự khác biệt và khả năng cạnh tranh với các đối thủ khác.",
+          "Cam kết luôn thích ứng với sự đổi mới của eSIM thông qua việc phát triển tính năng thích hợp cho người dùng, với các quan hệ đối tác trong tương lai",
+          "Đội ngũ chăm sóc khách hàng 24/7 với khả năng hỗ trợ đa ngôn ngữ và được đào tạo chuyên sâu về du lịch."
+        ],
+        "description": "Chúng tôi đang tìm kiếm các MNOs/MVNOs để cung cấp cho khách hàng nhiều loại sản phẩm eSIM/SIM với chất lượng cao hơn. Cùng chúng tôi mở rộng thị trường khách hàng của bạn với nền tảng đạt hàng chục triệu lưu lượng truy cập của chúng tôi.",
+        "modalDescription": "Chúng tôi đang tìm kiếm các MNOs/MVNOs để cung cấp cho khách hàng nhiều loại sản phẩm eSIM/SIM với chất lượng cao hơn. Cùng chúng tôi mở rộng thị trường khách hàng của bạn với nền tảng đạt hàng chục triệu lưu lượng truy cập của chúng tôi.",
+        "modalTitle": "Tối ưu hóa chi phí vận hành và mở rộng thị trường quốc tế với chúng tôi!",
+        "title": "Đối tác viễn thông"
+      },
+      "title": "Khám phá các chương trình hợp tác cùng chúng tôi dưới đây:"
+    }
+  },
+  "physicalSim": {
+    "description": "Hãy thử tìm SIM vật lý phù hợp với thiết bị của bạn <a>tại đây nha!</a>",
+    "title": "Thiết bị của bạn không hỗ trợ eSIM?"
+  },
+  "productDetail": {
+    "actions": {
+      "addedToCart": "Đã thêm vào giỏ hàng, thêm vào giỏ hàng để tiến hành thanh toán",
+      "addToCart": "Thêm vào giỏ",
+      "buyNow": "Mua ngay",
+      "contactToOrder": "Không thể đặt hàng",
+      "contactUs": "Liên hệ",
+      "quantity": "Số lượng:"
+    },
+    "contactInfo": {
+      "zaloHotline": "Liên hệ Zalo/Hotline: 0344535812",
+      "zaloHotlineShort": "Liên hệ Zalo/Hotline: 0344535812"
+    },
+    "contactSupport": {
+      "email": "Email",
+      "hotline": "Hotline",
+      "title": "Liên hệ tư vấn",
+      "zalo": "Zalo"
+    },
+    "currencyCode": "VND",
+    "customization": {
+      "capacityLabel": "Dung lượng data",
+      "days": "ngày",
+      "daysLabel": "Số ngày sử dụng: {days} ngày",
+      "durationLabel": "Số ngày sử dụng",
+      "selectCapacity": "Chọn dung lượng",
+      "selectDuration": "Chọn số ngày",
+      "selectedVariant": "Đã chọn",
+      "summary": "📋 Tóm tắt gói cước đã chọn:",
+      "summaryDaily": "{data}GB mỗi ngày",
+      "summaryDays": "{days} ngày sử dụng",
+      "summaryPriceRange": "{minPrice} ~ {maxPrice}",
+      "summaryTotal": "{data}GB tổng cộng",
+      "title": "Chọn Gói Cước",
+      "variantNotAvailable": "Tổ hợp này không có sẵn"
+    },
+    "details": {
+      "carrier": "Nhà mạng:",
+      "dataOnly": "Chỉ có thể sử dụng mạng",
+      "features": "Tính năng nổi bật",
+      "featuresList": [
+        "Kích hoạt tức thì qua QR Code",
+        "",
+        "",
+        "Tốc độ cao 5G/4G"
+      ],
+      "networkTech": "Công nghệ mạng:",
+      "packageType": "Loại gói:",
+      "productDescription": "Mô tả sản phẩm",
+      "sharing": "Khả năng chia sẻ:",
+      "sharingYes": "Có",
+      "specs": "Thông số kỹ thuật",
+      "speedAfter": "Tốc độ sau khi hết data:",
+      "timeCalculation": "Cách tính thời gian",
+      "timeDescription": "Theo giờ địa phương - eSIM kích hoạt từ lúc cài vào máy. Một ngày sử dụng eSIM được tính từ khi kích hoạt cho tới 23:59 tại quốc gia bạn đến."
+    },
+    "error": {
+      "fetchFailed": "Không thể tải chi tiết sản phẩm.",
+      "noProductFound": "Không tìm thấy sản phẩm."
+    },
+    "importantNotes": {
+      "compatibilityNote": "Lưu ý đặc biệt: Với các dòng SAMSUNG GALAXY S10, S10E, S10+ và Android series trước 2020, vui lòng liên hệ CSKH chúng tôi để kiểm tra tương thích.",
+      "compatibilityTitle": "Thiết bị tương thích",
+      "contactSupport": "Liên hệ CSKH",
+      "notes": [
+        "Vui lòng kiểm tra điện thoại của quý khách có hỗ trợ eSIM trước khi mua hàng. Đảm bảo rằng điện thoại của bạn là bản quốc tế không phải bản locked/unlocked.",
+        "Hạn kích hoạt eSIM là 30 ngày kể từ ngày nhận được email QR.",
+        "Chúng tôi khuyến khích mua nhiều hơn 1 ngày so với nhu cầu để tránh hết ngày sử dụng do lệch múi giờ giữa các nước.",
+        "Với các dòng SAMSUNG GALAXY S10, S10E, S10+ và Android series trước 2020 quý khách vui lòng liên hệ CSKH chúng tôi để kiểm tra loại eSIM bạn chọn có tương thích không",
+        "Việc sử dụng VPN có thể thay đổi cấu hình mạng, ảnh hưởng đến tốc độ và khả năng truy cập mạng.",
+        "Việc sử dụng VPN có thể vi phạm quy định của nhà mạng, dẫn đến nguy cơ khóa SIM. Chúng tôi không thể hỗ trợ giải quyết các vấn đề phát sinh do sử dụng VPN."
+      ],
+      "title": "Lưu ý quan trọng",
+      "vpnTitle": "Lưu ý về VPN"
+    },
+    "loading": "Đang tải...",
+    "locale": "vi",
+    "prices": {
+      "dealerPrice": "Giá đại lý",
+      "priceRangeApprox": "giá vào khoảng",
+      "retailPrice": "Giá bán lẻ"
+    },
+    "specs": {
+      "country": "Quốc gia",
+      "days": "{days} ngày",
+      "network": "Nhà Mạng"
+    },
+    "tabs": {
+      "details": "Chi tiết sản phẩm",
+      "notes": "Lưu ý quan trọng",
+      "videoGuide": "Hướng dẫn cài đặt"
+    },
+    "videoGuide": {
+      "description": "Xem video hướng dẫn chi tiết cách cài đặt và kích hoạt eSIM trên thiết bị của bạn.",
+      "title": "Hướng dẫn cài đặt eSIM",
+      "videoTitle": "Video hướng dẫn cài đặt eSIM"
+    }
+  },
+  "ProductLayout": {
+    "categories": "Danh mục"
+  },
+  "ProductList": {
+    "loading": "Đang tải...",
+    "noProducts": "Không có sản phẩm",
+    "price": "Giá",
+    "viewDetails": "Xem chi tiết"
+  },
+  "Register": {
+    "aria": {
+      "form": "Biểu mẫu đăng ký",
+      "section": "Phần đăng ký tài khoản"
+    },
+    "breadcrumb": {
+      "account": "Tài khoản",
+      "home": "Trang chủ",
+      "register": "Đăng ký"
+    },
+    "form": {
+      "email_label": "Email",
+      "email_placeholder": "Nhập địa chỉ email của bạn",
+      "first_name_label": "Tên",
+      "first_name_placeholder": "Nhập tên của bạn",
+      "last_name_label": "Họ",
+      "last_name_placeholder": "Nhập họ của bạn",
+      "password_label": "Mật khẩu",
+      "password_placeholder": "Nhập mật khẩu của bạn",
+      "phone_label": "Số điện thoại",
+      "phone_placeholder": "Nhập số điện thoại của bạn",
+      "submit": "Đăng ký",
+      "title": "Thông tin đăng ký"
+    },
+    "login_link": "Đăng nhập ngay",
+    "login_prompt": "Bạn đã có tài khoản?",
+    "title": "Đăng ký tài khoản"
+  },
+  "SearchBanner": {
+    "checkDeviceLink": "Tại đây",
+    "checkDeviceText": "Kiểm tra thiết bị có hỗ trợ eSIM không",
+    "countryPlaceholder": "Tên quốc gia",
+    "daysPlaceholder": "Số ngày",
+    "heading": "Tìm SIM tốt nhất cho điểm đến của bạn!"
+  },
+  "Sidebar": {
+    "categories": "Danh mục",
+    "close": "Đóng",
+    "eSim": "eSIM",
+    "physicalSim": "SIM vật lý",
+    "productFilter": "Bộ lọc sản phẩm",
+    "selectContinent": "Chọn châu lục",
+    "selectCountry": "Chọn quốc gia",
+    "simType": "Chọn loại"
+  },
+  "Simvatly": {
+    "locale": "vi",
+    "product": {
+      "addToCart": "Xem chi tiết",
+      "price": "Giá:"
+    },
+    "tabs": {
+      "africa": "Châu Phi",
+      "all": "Tất cả",
+      "antarctica": "Châu Nam Cực",
+      "asia": "Châu Á",
+      "australia": "Châu Úc",
+      "europe": "Châu Âu",
+      "north_america": "Bắc Mỹ",
+      "south_america": "Nam Mỹ"
+    },
+    "title": "Sản phẩm SIM Vật Lý",
+    "viewAll": "Xem tất cả"
+  },
+  "supportedDevices": {
+    "Apple": {
+      "AppleWatch": [
+        "Apple Watch Series 10",
+        "Apple Watch Series 3, 4, 5, 6, 7, 8, 9",
+        "Apple Watch Ultra, Ultra 2, Ultra 3",
+        "Apple Watch SE, SE 2, SE 3",
+        "Apple Watch Nike, Nike+, Hermes, Edition"
+      ],
+      "iPad": [
+        "iPad Air (3rd, 4th, 5th, 6th generation)",
+        "iPad Pro (1st, 2nd, 3rd, 4th, 5th, 6th, 7th generation)",
+        "iPad (7th, 8th, 9th, 10th, 11th generation)",
+        "iPad Mini (5th, 6th, 7th generation)"
+      ],
+      "iPhone": [
+        "iPhone 17, 17 Plus, 17 Pro, 17 Pro Max (2025)",
+        "iPhone 16, 16 Plus, 16 Pro, 16 Pro Max",
+        "iPhone 15, 15 Plus, 15 Pro, 15 Pro Max",
+        "iPhone 14, 14 Plus, 14 Pro, 14 Pro Max",
+        "iPhone 13, 13 Mini, 13 Pro, 13 Pro Max",
+        "iPhone 12, 12 Mini, 12 Pro, 12 Pro Max",
+        "iPhone 11, 11 Pro, 11 Pro Max",
+        "iPhone XS, XS Max, XR",
+        "iPhone SE (2020), iPhone SE (2022)"
+      ]
+    },
+    "Google": {
+      "Pixel": [
+        "Pixel 10, 10 Pro, 10 Pro XL, 10a (2025)",
+        "Pixel 9, 9 Pro, 9 Pro XL, 9a",
+        "Pixel 8, 8 Pro, 8a",
+        "Pixel 7, 7 Pro, 7a",
+        "Pixel 6, 6 Pro, 6a",
+        "Pixel 5, 5a",
+        "Pixel 4, 4 XL, 4a",
+        "Pixel 3, 3 XL, 3a, 3a XL",
+        "Pixel 2, 2 XL (Google Fi only)",
+        "Pixel Fold"
+      ],
+      "PixelWatch": ["Pixel Watch 3 (2025)", "Pixel Watch 2", "Pixel Watch"]
+    },
+    "Huawei": {
+      "Mate": [
+        "Mate 70 Pro, Mate 70 (2025)",
+        "Mate 60 Pro, Mate 60",
+        "Mate 50 Pro, Mate 50",
+        "Mate 40 Pro, Mate 40"
+      ],
+      "P": [
+        "P70 Pro, P70 (2025)",
+        "P60 Pro, P60",
+        "P50, P50 Pro (not P50 Pro+)",
+        "P40, P40 Pro (not P40 Pro+)"
+      ]
+    },
+    "Oppo": {
+      "A": ["A56s 5G", "A55s 5G"],
+      "Find": [
+        "Find X9, X9 Pro (2025)",
+        "Find X8, X8 Pro (2025)",
+        "Find X7, X7 Ultra",
+        "Find X6, X6 Pro",
+        "Find X5, X5 Pro",
+        "Find X3 Pro",
+        "Find N3, N3 Flip"
+      ],
+      "Reno": [
+        "Reno 15, 15 Pro (2025)",
+        "Reno 14, 14 Pro (2025)",
+        "Reno 11, 11 Pro",
+        "Reno 10, 10 Pro",
+        "Reno 6 Pro 5G",
+        "Reno 5A"
+      ]
+    },
+    "Others": {
+      "Motorola": [
+        "Razr 50, Razr 50 Ultra (2025)",
+        "Razr 2019, Razr 5G, Razr 40, Razr 40 Ultra, Razr+",
+        "Edge+ (2020), Edge 40 Pro",
+        "Moto G54, G55 5G, G53J 5G, G52J 5G, G52J 5G II"
+      ],
+      "Nokia": ["X40 (2025)", "X30", "XR21 (select regions)", "G60"],
+      "OnePlus": [
+        "OnePlus 14, 14 Pro (2025)",
+        "OnePlus 13, 12, 12R, 11",
+        "OnePlus 9 Pro"
+      ],
+      "Others": [
+        "Honor Magic6 Pro, Magic5 Pro, Magic4 Pro, 90",
+        "Fairphone 5",
+        "Fairphone 4",
+        "HAMMER Explorer PRO, Blade 3, Blade 5G",
+        "myPhone NOW eSIM",
+        "Sharp AQUOS R9, R9 Pro, Sense8, Sense8 Plus (2025)",
+        "Sharp AQUOS R8, R8 Pro, Sense7, Sense7 Plus, Wish3",
+        "Rakuten Mini, Big, Big-S, Hand, Hand 5G",
+        "DOOGEE V30",
+        "NUU X5",
+        "Gemini PDA"
+      ],
+      "Vivo": ["X300 Ultra (2025)", "X200 Ultra (2025)", "X100, X100 Pro"],
+      "Xiaomi": [
+        "Xiaomi 15, 15 Pro (2025)",
+        "Xiaomi 14, 14 Pro",
+        "Xiaomi 13, 13 Pro, 13 Lite, 13T Pro",
+        "Xiaomi 12T Pro",
+        "Redmi Note 14 Pro",
+        "Redmi Note 13 Pro"
+      ]
+    },
+    "Samsung": {
+      "FoldFlip": [
+        "Galaxy Z Fold 7, Z Flip 7 (2025)",
+        "Galaxy Z Fold 6, Z Flip 6",
+        "Galaxy Z Fold 5, Z Flip 5",
+        "Galaxy Z Fold 4, Z Flip 4",
+        "Galaxy Z Fold 3, Z Flip 3",
+        "Galaxy Z Fold 2, Z Flip"
+      ],
+      "Galaxy": [
+        "Galaxy S26, S26+, S26 Ultra (2026)",
+        "Galaxy S25, S25+, S25 Ultra (2025)",
+        "Galaxy S24, S24+, S24 Ultra",
+        "Galaxy S23, S23+, S23 Ultra",
+        "Galaxy S22, S22+, S22 Ultra",
+        "Galaxy S21, S21+, S21 Ultra (select models)",
+        "Galaxy S20, S20+, S20 Ultra (select models)",
+        "Galaxy A56 5G (select regions)",
+        "Galaxy A55 5G (select regions)",
+        "Galaxy A54 5G (SCG21, SC-53D, SM-A546B/DS, SM-A546S, SM-A546U1)"
+      ],
+      "Note": ["Galaxy Note 20, Note 20 Ultra"]
+    },
+    "Sony": {
+      "Xperia": [
+        "Xperia 1 VII, 5 VII (2025)",
+        "Xperia 1 VI, 5 VI",
+        "Xperia 1 V, 5 V",
+        "Xperia 1 IV, 5 IV",
+        "Xperia 10 V",
+        "Xperia 10 IV",
+        "Xperia 10 III Lite",
+        "Xperia Ace III"
+      ]
+    }
+  },
+  "warningNotes": {
+    "Apple": [
+      "iPhones phiên bản 2 SIM vật lý không hỗ trợ eSIM. Vui lòng kiểm tra Cài đặt > Di động (gói cước di động) để chắc rằng có mục 'Thêm eSIM'",
+      "Tất cả iPhones mua từ Trung Quốc, Hongkong, Macau KHÔNG hỗ trợ eSIM."
+    ],
+    "description": "Các thiết bị {brand} sau không hỗ trợ eSIM:",
+    "Google": [
+      "Google Pixel 3 mua từ Úc, Nhật, Đài Loan, mua với dịch vụ của các nhà mạng từ Mỹ hoặc Canada (trừ nhà mạng Sprint và dịch vụ Google Fi).",
+      "Google Pixel 3a mua tại Nhật và Đông Nam Á hoặc với dịch vụ Verizon."
+    ],
+    "label": "*Lưu ý:*",
+    "Samsung": [
+      "Tất cả Samsung S20 FE & S21 FE.",
+      "Tất cả Samsung mua từ Trung Quốc, HongKong, Macao và Đài Loan.",
+      "S20/S21, Galaxy Z Flip 5G, Note 20 Ultra, Z Fold 2, Galaxy S21 5G, Galaxy S21+ 5G, Galaxy S21 Ultra 5G, S20, Galaxy Z Fold 2, Galaxy Z Fold 5 mua từ Mỹ.",
+      "Hầu hết Samsung Galaxy mua từ Hàn Quốc không hỗ trợ eSIM (trừ Galaxy S23, S23+, S23 Ultra, Z Flip4, Z Fold4, Z Flip5, Z Fold5, & A54 5G)."
+    ]
+  },
+  "warningSection": {
+    "contactNote": "Để kiểm tra chắc chắn xem điện thoại của bạn có hỗ trợ eSIM hay không, bạn có thể liên hệ nơi bạn mua thiết bị để kiểm tra thông tin chính xác nhất.",
+    "description": "Vui lòng đảm bảo điện thoại của bạn hỗ trợ eSIM trước khi mua. Các thông tin để kiểm tra dưới đây chỉ mang tính chất tham khảo, chúng tôi không chịu trách nhiệm cho bất kỳ thay đổi thông tin nào nếu có. <strong>Chúng tôi sẽ không hoàn tiền cho bất kỳ điện thoại nào không hỗ trợ eSIM, gồm các trường hợp sau:</strong>",
+    "list": [
+      "Một số mẫu điện thoại hai SIM vật lý không hỗ trợ eSIM.",
+      "Điện thoại bị khóa mạng cố định (thuê bao ký hợp đồng dài hạn với nhà mạng).",
+      "Một số mẫu điện thoại được mua ở một số quốc gia, tham khảo bảng bên dưới."
+    ],
+    "title": "Lưu ý quan trọng"
+  }
+}
